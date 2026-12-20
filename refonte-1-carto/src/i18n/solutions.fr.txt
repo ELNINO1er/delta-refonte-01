@@ -1,0 +1,86 @@
+0|Solutions &amp; offres
+1|Une solution de suivi-évaluation pour
+2|tout type d’organisation
+3|Des offres adaptées à tous les besoins de suivi-évaluation. Choisissez un abonnement cloud partagé ou un déploiement sur vos propres serveurs, et recevez un devis construit autour de votre programme.
+4|PMU
+5|Unités de gestion de projet
+6|Multi-projets et programmes, avec les outils dont une unité de coordination a besoin.
+7|Suivi du plan de travail et du budget annuels
+8|Indicateurs clés de performance
+9|Cadre de résultats des indicateurs
+10|Collecte de données mobile
+11|Analyses et automatisation des tableaux de bord
+12|Dépôt de documents multimédias
+13|Gestion et partage des connaissances
+14|Outils de communication et de collaboration
+15|Demander un devis
+16|OSAPP
+17|Administration publique
+18|Pour les institutions chargées de planifier, suivre et évaluer les investissements publics.
+19|Suivi des étapes de préparation
+20|Planification
+21|Suivi des performances par indicateurs et critères
+22|Classement par secteur, lieu et source de financement
+23|Suivi des investissements
+24|Visualisation des données géographiques
+25|Outils de partage d’information et administration des utilisateurs
+26|Page d’accueil personnalisée
+27|Demander un devis
+28|ONG
+29|ONG
+30|Partagez l’information en temps réel avec partenaires, bailleurs et agences.
+31|Multi-projets et programmes
+32|Suivi des activités
+33|Suivi du cadre logique
+34|Collecte de données mobile
+35|Analyses
+36|Demander un devis
+37|SUR MESURE
+38|Solution sur mesure
+39|Conçue autour de vos besoins d’information.
+40|Analyse des besoins d’information
+41|Configuration et développement d’une solution sur mesure
+42|Déploiement sur le serveur du client
+43|Demander un devis
+44|Hébergement
+45|Cloud ou
+46|sur site
+47|Le déploiement prend de 1 à 5 semaines, selon votre choix.
+48|SOLUTION CLOUD
+49|Serveur partagé, par abonnement
+50|Hébergée sur des serveurs très sécurisés et tolérants aux pannes (99,97 % de disponibilité), avec mises à niveau automatiques et support en ligne dans le cadre d’un accord de niveau de service.
+51|SOLUTION SUR SITE
+52|Hébergée par le client
+53|Déployée sur vos propres serveurs (mode privé) et configurée pour tenir compte de vos besoins spécifiques.
+54|La plateforme offre
+55|Ce qui est inclus
+56|avec DELTA
+57|Le nombre d’utilisateurs, l’hébergement et les options varient selon la solution. Demandez un devis pour le détail de votre offre.
+58|Certificat de sécurité
+59|Tolérance aux pannes 99,97 %
+60|Piste d’audit
+61|Alertes système
+62|Support en ligne
+63|Accord de niveau de service
+64|Mises à niveau automatiques
+65|Anglais, français, arabe, espagnol, portugais
+66|Réversibilité des données
+67|Application mobile
+68|Collecte de données en ligne et hors ligne
+69|Import des données ODK et Kobo
+70|Pour démarrer
+71|De l’appel initial à
+72|la mise en service
+73|Analyse des besoins d’information
+74|Nous écoutons votre programme et votre méthode de suivi-évaluation.
+75|Devis
+76|Vous choisissez la solution, le mode d’hébergement et les options.
+77|Configuration
+78|DELTA est configuré selon votre cadre et vos utilisateurs.
+79|Déploiement &amp; formation
+80|En service en 1 à 5 semaines, avec webinaires et support local.
+81|Quelle solution convient à
+82|votre organisation ?
+83|Parlez-nous de votre programme et recevez un devis adapté.
+84|Demander un devis
+85|Voir les témoignages clients

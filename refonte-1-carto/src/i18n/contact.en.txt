@@ -1,0 +1,27 @@
+0|Contact
+1|Let’s talk about
+2|your programme
+3|Tell us what you monitor and how. You will get a tailored demo and a quote for cloud or on-premise deployment.
+4|Full name
+5|Work email
+6|Organisation
+7|Solution of interest
+8|Not sure yet
+9|PMU, Project Management Units
+10|OSAPP, Public administration
+11|NGO
+12|Custom
+13|How can we help?
+14|Number of projects, users, countries, hosting preference…
+15|Send request
+16|Submitting opens your email app with the message ready to send. A hosted form can replace this before launch.
+17|Email
+18|contact@delta-monitoring.com
+19|Phone
+20|Publisher
+21|DeltaGIS
+22|What happens next
+23|We study your information needs
+24|You see a demo on your own framework
+25|You receive a quote
+26|Go live in 1 to 5 weeks

@@ -1,0 +1,115 @@
+0|Plateforme
+1|Tous les modules dont vous avez besoin,
+2|rien de superflu
+3|Huit modules connectés couvrent toute la chaîne de résultats, du portefeuille jusqu’à une seule donnée collectée sur le terrain.
+4|Demander une démo
+5|Modules
+6|Portefeuille
+7|Gestion
+8|Indicateurs
+9|Collecte de données
+10|Tableaux de bord
+11|SIG
+12|Apprentissage
+13|Administration
+14|01 · PORTEFEUILLE
+15|Gérez de nombreux projets comme
+16|un seul portefeuille
+17|Le portefeuille ajoute un niveau au-dessus de vos projets pour créer des indicateurs transversaux et piloter ensemble des initiatives similaires. Chaque activité ou tâche est entièrement configurable, avec ses propres rapports automatisés et son tableau de bord.
+18|Vues liste, carte et tableau de bord de chaque projet
+19|Filtres de statut : non démarré, actif, suspendu, terminé
+20|Indicateurs et activités transversaux
+21|Tableaux de bord des risques, problèmes et missions
+22|Portefeuille de projets
+23|02 · GESTION
+24|Planifiez activités, budgets
+25|et fonds
+26|Planifiez et suivez des activités de périodicités différentes, et attribuez des pondérations selon le budget, le coût réel ou d’autres critères. Choisissez jusqu’à trois niveaux de planification physique et financière.
+27|Planification globale ou pluriannuelle
+28|Plan de travail et budget annuel (PTBA)
+29|Plans à court terme : semestre, trimestre, mois
+30|Décaissement des fonds, financement et calendriers de projet
+31|Plan d’activités et budget
+32|03 · INDICATEURS
+33|De la valeur de base à
+34|la cible finale
+35|Établissez une hiérarchie logique d’objectifs, d’effets, de produits et d’activités, puis suivez, collectez et agrégez les données d’indicateurs au même endroit. Un calculateur d’indicateurs dédié gère vos formules.
+36|Valeurs de base, cibles et réalisations avec circuit de validation et permissions
+37|Désagrégation, indicateurs transversaux et rapports personnalisés
+38|Rapports intégrés et vue du cadre de résultats
+39|Partagez des formulaires avec des utilisateurs externes via un accès à usage unique
+40|Indicateurs avec cadre logique
+41|04 · COLLECTE DE DONNÉES
+42|Collectez partout,
+43|en ligne ou hors ligne
+44|L’application mobile DELTA fonctionne sur toute tablette ou tout smartphone Android. Chargez vos formulaires, travaillez sans connexion, puis glissez un formulaire pour envoyer ses enregistrements vers votre base de données.
+45|Formulaires électroniques pour les activités et les indicateurs
+46|Mode hors ligne avec chargement des données en un geste
+47|Modifiez ou supprimez les enregistrements déjà saisis
+48|Importez les données ODK et Kobo
+49|Mode hors ligne
+50|Enquête ménages
+51|12 enregistrements
+52|Contrôle d’un point d’eau
+53|5 enregistrements
+54|Présence à une formation
+55|8 enregistrements
+56|Mettre à jour les données
+57|05 · TABLEAUX DE BORD
+58|Des rapports qui
+59|se rédigent seuls
+60|DELTA génère toutes sortes de tableaux de bord et de rapports pour le suivi des activités, du budget et l’analyse des indicateurs, du plus simple au plus complexe. Exportez graphiques et courbes ou partagez-les avec votre équipe.
+61|Tableaux de bord de projet, d’avancement, d’activité et d’indicateurs
+62|Jauges du % du budget, du % de la cible et de l’achèvement
+63|Des graphiques exportables dans vos rapports
+64|Tableau de bord d’activité avec jauges et graphiques
+65|06 · CARTOGRAPHIE SIG
+66|Voyez vos résultats
+67|là où ils se produisent
+68|En superposant des couches de données sur une carte, les utilisateurs repèrent des schémas, des tendances et des relations que tableaux et graphiques cachent. Cartographiez lieux, bénéficiaires, réalisations et activités pour évaluer la portée et l’impact.
+69|Couches, filtres et légendes par indicateur et par pays
+70|Visualisation spatiale au niveau de l’indicateur
+71|Compatible avec ArcGIS et GeoServer
+72|Vue cartographique avec couches et légende
+73|07 · APPRENTISSAGE &amp; CONNAISSANCES
+74|Transformez l’expérience en
+75|meilleures pratiques
+76|Organisez et stockez les données, tirez les leçons de l’expérience passée et adoptez les bonnes pratiques pour améliorer la gestion et les processus de suivi-évaluation.
+77|Communautés de pratique pour communiquer et collaborer
+78|Soutenez le développement des équipes et des compétences
+79|Accès facile aux informations utiles
+80|Leçons apprises
+81|Bonnes pratiques
+82|Communautés de pratique
+83|Dépôt de documents
+84|Formation
+85|Partage des connaissances
+86|08 · ADMINISTRATION &amp; SÉCURITÉ
+87|Contrôlez, tracez et
+88|restez conforme
+89|Définissez des profils et des permissions pour optimiser la collaboration tout en protégeant les informations sensibles. Des paramètres de sécurité avancés garantissent la confidentialité des données et le respect des règles de l’organisation.
+90|Circuits de validation et permissions par module et par lieu
+91|Piste d’audit qui enregistre les modifications
+92|Plateforme personnalisable, cinq langues
+93|Valeur d’indicateur mise à jour
+94|Circuit de validation approuvé
+95|Permission modifiée
+96|Document téléversé
+97|Rapport exporté
+98|Collaboration
+99|Pensé pour
+100|travailler ensemble
+101|Messagerie intégrée, fils d’actualité et alertes assurent une communication en temps réel au sein de la plateforme, avec une vue claire des tâches et de l’avancement.
+102|Fil d’actualité de la communauté
+103|Partagez les nouvelles avec toute l’équipe.
+104|Calendrier partagé
+105|Gérez les échéances et coordonnez les activités.
+106|Messagerie et chat
+107|Messages et salon de discussion dans la barre d’outils principale.
+108|Alertes
+109|Sachez quand des indicateurs ou des tâches demandent votre attention.
+110|Découvrez la plateforme
+111|en direct
+112|Nous configurerons une démo autour de votre propre cadre.
+113|Demander une démo
+114|Voir les solutions

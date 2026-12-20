@@ -1,0 +1,115 @@
+0|Platform
+1|Every module you need,
+2|nothing you don’t
+3|Eight connected modules cover the whole results chain, from the portfolio down to a single data point collected in the field.
+4|Request a demo
+5|Modules
+6|Portfolio
+7|Management
+8|Indicators
+9|Data collection
+10|Dashboards
+11|GIS
+12|Learning
+13|Administration
+14|01 · PORTFOLIO
+15|Manage many projects as
+16|one portfolio
+17|The Portfolio adds a level above your projects so you can create cross-cutting indicators and manage similar initiatives together. Each activity or task is fully configurable, with its own automated reports and dashboard.
+18|List, map and dashboard views of every project
+19|Status filters: not started, active, suspended, completed
+20|Cross-cutting indicators and activities
+21|Risk, problem and mission dashboards
+22|Projects portfolio
+23|02 · MANAGEMENT
+24|Plan activities, budgets
+25|and funds
+26|Plan and monitor activities with different periodicity, and assign weights based on budget, actual cost or other criteria. Choose up to three levels of physical and financial planning.
+27|Global or multi-year planning
+28|Annual Work Programme and Budget (AWPB)
+29|Short-term plans: semester, quarter, month
+30|Funds disbursement, financing and project timelines
+31|Activity plan and budget
+32|03 · INDICATORS
+33|From baseline to
+34|final target
+35|Establish a logical hierarchy of objectives, outcomes, outputs and activities, then track, collect and aggregate indicator data in one place. A special Indicators Calculator handles your formulas.
+36|Baselines, targets and actuals with workflow and permissions
+37|Disaggregation, cross-cutting indicators and custom reports
+38|Built-in reports and a results framework view
+39|Share forms with external users using single-time access
+40|Indicators with log frame
+41|04 · DATA COLLECTION
+42|Collect anywhere,
+43|online or offline
+44|The DELTA mobile app runs on any Android tablet or smartphone. Load your forms, work without a connection, then swipe a form to send its records to your database.
+45|Electronic forms for activities and indicators
+46|Offline mode with a one-tap data load
+47|Edit or delete records already entered
+48|Import ODK and Kobo data
+49|Offline mode
+50|Household survey
+51|12 records
+52|Water point check
+53|5 records
+54|Training attendance
+55|8 records
+56|Update data
+57|05 · DASHBOARDS
+58|Reports that
+59|write themselves
+60|DELTA generates all kinds of dashboards and reports for activity monitoring, budget monitoring and indicator analysis, from the simplest to the most complex. Export charts and graphs or share them with your team.
+61|Project, progress, activity and indicator dashboards
+62|% of budget, % of target and completion gauges
+63|Charts that export to your reports
+64|Activity dashboard with gauges and charts
+65|06 · GIS MAPPING
+66|See your results
+67|where they happen
+68|By overlaying data layers on a map, users identify patterns, trends and relationships that tables and charts hide. Map locations, beneficiaries, achievements and activities to assess reach and impact.
+69|Layers, filters and legends by indicator and country
+70|Spatial visualisation at the indicator level
+71|Works with ArcGIS and GeoServer
+72|Map view with layers and legend
+73|07 · LEARNING &amp; KNOWLEDGE
+74|Turn experience into
+75|better practice
+76|Organise and store data, learn from past experience and adopt best practices to improve management and M&amp;E processes.
+77|Communities of practice for communication and collaboration
+78|Support staff development and skills
+79|Easy access to relevant information
+80|Lessons learned
+81|Best practices
+82|Communities of practice
+83|Documents repository
+84|Training
+85|Knowledge sharing
+86|08 · ADMINISTRATION &amp; SECURITY
+87|Control, trace and
+88|stay compliant
+89|Set user profiles and permissions to optimise collaboration while protecting sensitive information. Advanced security settings keep data confidential and aligned with organisational rules.
+90|Workflows, and permissions by module and location
+91|Audit trail that records changes
+92|Customisable platform, five languages
+93|Indicator value updated
+94|Workflow approved
+95|Permission changed
+96|Document uploaded
+97|Report exported
+98|Collaboration
+99|Built to
+100|work together
+101|Built-in messaging, newsfeeds and alerts keep real-time communication inside the platform, with clear visibility into tasks and progress.
+102|Community newsfeed
+103|Share updates with the whole team.
+104|Shared calendar
+105|Manage deadlines and coordinate activities.
+106|Mailbox and chat
+107|Messages and a chatroom in the main toolbar.
+108|Alerts
+109|Know when indicators or tasks need attention.
+110|See the platform
+111|live
+112|We will configure a demo around your own framework.
+113|Request a demo
+114|See solutions

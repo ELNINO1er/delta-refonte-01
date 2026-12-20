@@ -1,0 +1,99 @@
+0|Ressources
+1|Apprendre, partager et
+2|tirer le meilleur
+3|du suivi-évaluation
+4|Des articles sur la pratique du suivi et de l’évaluation, et le centre d’apprentissage des utilisateurs DELTA.
+5|Blog
+6|Articles de
+7|suivi-évaluation
+8|(S&amp;E)
+9|Pratique
+10|Le vrai coût du suivi-évaluation sur Excel
+11|Sur la ligne budgétaire, le tableur ne coûte rien. Le coût apparaît ailleurs.
+12|Lire l’article →
+13|Méthode
+14|Théorie du changement : à quoi elle sert vraiment, au-delà du schéma
+15|Réduite à un schéma produit pour un bailleur, elle perd l’essentiel de sa valeur.
+16|Lire l’article →
+17|Évaluation
+18|Évaluation d’impact : un luxe réservé aux grands projets ?
+19|La vraie question n’est pas de savoir si un projet est grand, mais ce que vous avez besoin d’apprendre.
+20|Lire l’article →
+21|Méthode
+22|Choisir une méthode de suivi-évaluation : partir de la question d’évaluation
+23|La première question n’est pas « comment collecterons-nous les données ? ».
+24|Lire l’article →
+25|Méthode
+26|Cadre logique et projets complexes : dépassé ou prêt à évoluer ?
+27|Plus de cinquante ans après son apparition, le cadre logique fait toujours débat.
+28|Lire l’article →
+29|Indicateurs
+30|Taux de réalisation : ce qu’ils ne disent pas de la performance d’un projet
+31|Un projet peut afficher 95 % de taux de réalisation et pourtant livrer peu.
+32|Lire l’article →
+33|Évaluation
+34|Évaluation de l’équité : mesurer si un projet ne laisse vraiment personne de côté
+35|Un projet peut bien performer sans être équitable.
+36|Lire l’article →
+37|Apprentissage
+38|Le paradoxe du suivi-évaluation parfait : quand la rigueur empêche d’apprendre
+39|Comment un système de suivi-évaluation techniquement irréprochable peut limiter l’apprentissage de l’organisation.
+40|Lire l’article →
+41|Pratique
+42|Plus de données, moins de décisions : pourquoi le suivi-évaluation pilote rarement les projets
+43|Les projets produisent plus de données que jamais, mais elles ne pilotent presque rien.
+44|Lire l’article →
+45|Redevabilité
+46|Redevabilité envers les bénéficiaires : un changement de paradigme
+47|Les bénéficiaires ont-ils droit aux résultats du projet ?
+48|Lire l’article →
+49|Indicateurs
+50|Indicateurs de renforcement des capacités : comment mesurer vraiment les effets d’une formation
+51|Former n’est pas transformer. Mesurer n’est pas compter.
+52|Lire l’article →
+53|Apprentissage
+54|Données, information, connaissance : la confusion qui coûte cher aux projets
+55|Trois termes employés indifféremment dans les cadres logiques.
+56|Lire l’article →
+57|Voir tous les articles du blog DELTA
+58|Centre d’apprentissage
+59|Tout pour
+60|maîtriser DELTA
+61|La base de connaissances couvre chaque module. Certaines catégories demandent une connexion DELTA.
+62|Premiers pas
+63|Connectez-vous et découvrez la barre d’outils principale.
+64|Portefeuille
+65|Vues liste, carte et tableau de bord de vos projets.
+66|Gestion
+67|Planifiez activités, budgets et fonds.
+68|Indicateurs (KPI)
+69|Valeurs de base, cibles, réalisations et rapports.
+70|Collecte de données
+71|Formulaires, application mobile et mode hors ligne.
+72|Tableaux de bord
+73|Graphiques, jauges et rapports partageables.
+74|Apprentissage
+75|Partage des connaissances et communautés de pratique.
+76|Administration
+77|Utilisateurs, permissions et circuits de validation.
+78|Webinaires
+79|Travailler avec les rapports.
+80|Formations
+81|Comment créer un projet.
+82|Brochure produit (PDF)
+83|Modules et solutions dans un seul document.
+84|FAQ
+85|Utiliser
+86|l’application mobile DELTA
+87|Comment l’installer et me connecter ?
+88|DELTA mobile est une application Android à installer sur toute tablette ou tout smartphone. Ouvrez-la, puis saisissez votre adresse e-mail, votre mot de passe et le nom de votre espace.
+89|Que contient le menu de l’application ?
+90|Accueil liste vos projets. Activités collecte les données des activités de projet. Indicateurs permet de saisir les valeurs des indicateurs de suivi. Formulaires affiche les enregistrements de collecte électronique.
+91|Comment ajouter, modifier ou supprimer des données ?
+92|Choisissez le type de données, puis utilisez le bouton + pour un nouvel enregistrement et Valider pour terminer. Touchez une entrée pour la modifier, ou faites-la glisser vers la gauche pour afficher le bouton de suppression.
+93|Comment synchroniser, et puis-je travailler hors ligne ?
+94|Glissez une ligne de formulaire de droite à gauche et appuyez sur Mettre à jour les données pour la transférer vers la base de données de votre organisation. Appuyez sur Charger pour mettre les données sur votre appareil, puis travaillez sans connexion internet.
+95|Une question restée
+96|sans réponse ?
+97|Notre équipe se fera un plaisir de vous aider.
+98|Nous contacter

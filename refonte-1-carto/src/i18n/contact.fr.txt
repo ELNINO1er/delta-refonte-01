@@ -1,0 +1,27 @@
+0|Contact
+1|Parlons de
+2|votre programme
+3|Dites-nous ce que vous suivez et comment. Vous recevrez une démo adaptée et un devis pour un déploiement cloud ou sur site.
+4|Nom complet
+5|E-mail professionnel
+6|Organisation
+7|Solution souhaitée
+8|Pas encore décidé
+9|PMU, Unités de gestion de projet
+10|OSAPP, Administration publique
+11|ONG
+12|Sur mesure
+13|Comment pouvons-nous vous aider ?
+14|Nombre de projets, d’utilisateurs, de pays, préférence d’hébergement…
+15|Envoyer la demande
+16|L’envoi ouvre votre application de messagerie avec le message prêt à partir. Un formulaire hébergé pourra le remplacer avant la mise en ligne.
+17|E-mail
+18|contact@delta-monitoring.com
+19|Téléphone
+20|Éditeur
+21|DeltaGIS
+22|Et ensuite ?
+23|Nous étudions vos besoins d’information
+24|Vous voyez une démo sur votre propre cadre
+25|Vous recevez un devis
+26|Mise en service en 1 à 5 semaines

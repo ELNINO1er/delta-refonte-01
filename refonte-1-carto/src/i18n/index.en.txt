@@ -1,0 +1,241 @@
+0|M&amp;E
+1|Used in 50+ countries
+2|The perfect software for
+3|monitoring
+4|&amp;
+5|evaluation
+6|Plan, monitor and report on one platform that runs on
+7|the cloud|your own servers|any Android device|offline sites
+8|Request a demo
+9|Explore the platform
+10|English · Français · العربية · Español · Português &nbsp;·&nbsp; Live in 1 to 5 weeks
+11|Offline
+12|mobile data collection
+13|availability, cloud SLA
+14|GIS
+15|results on the map
+16|DELTA Monitoring · Projects Portfolio
+17|DELTA Monitoring portfolio screen with project cards, status filters and search
+18|Funded and trusted by the organisations that shape development
+19|World Bank
+20|African Development Bank
+21|European Union
+22|IFAD
+23|Asian Development Bank
+24|Islamic Development Bank
+25|IFRC
+26|CORAF
+27|UNFPA · SWEDD
+28|Planning Institute of Jamaica
+29|SOS Sahel
+30|Sahara and Sahel Observatory
+31|ADERIZ
+32|Footsteps Africa
+33|NSW Aboriginal Land Council
+34|Why DELTA
+35|Spreadsheets, scattered folders and late reports hide what your projects achieve. DELTA gives you
+36|one platform
+37|to plan, collect, analyse and report, from the logframe to the field, and from the field to the donor.
+38|countries where DELTA is used
+39|weeks to go live, cloud or on-premise
+40|availability on the cloud solution
+41|languages: EN, FR, AR, ES, PT
+42|Ecosystem
+43|Bring M&amp;E into the tools
+44|you already use
+45|DELTA sits at the centre of your data: GIS layers, forms collected in the field, shared documents and accounting all feed one results framework, with no data left behind.
+46|Import ODK and Kobo data
+47|Use ArcGIS and GeoServer for spatial layers
+48|Connect SharePoint documents
+49|Cloud subscription or your own servers
+50|Explore the platform
+51|DELTA
+52|ArcGIS
+53|GIS layers
+54|GeoServer
+55|Map services
+56|SharePoint
+57|Documents
+58|ODK
+59|Field forms
+60|Kobo
+61|Field forms
+62|Accounting
+63|Finance
+64|One platform for all users
+65|From portfolio to proof,
+66|in one connected flow
+67|Every module is connected, so a number entered in the field rolls up to your results framework. The animations below are illustrative; real screens are on the platform page.
+68|Portfolio
+69|All your projects
+70|Planning
+71|Activities and budgets
+72|Indicators
+73|Baseline to target
+74|Dashboards
+75|Auto-generated
+76|GIS
+77|Results on a map
+78|See every project in one place
+79|List, map and dashboard views
+80|Filter by status: not started, active, suspended, completed
+81|Cross-cutting indicators across similar initiatives
+82|Learn more
+83|Animated workflow
+84|Plan activities and budgets
+85|Global or multi-year planning
+86|Annual Work Programme and Budget (AWPB)
+87|Short-term plans by semester, quarter or month
+88|Learn more
+89|Animated workflow
+90|Track indicators from baseline to target
+91|A logical hierarchy of goals, outcomes and outputs
+92|Built-in calculator for your indicator formulas
+93|Ready-made reports and a results framework view
+94|Learn more
+95|Animated workflow
+96|Dashboards that build themselves
+97|Activity, budget and indicator analysis
+98|Gauges for % of budget, % of target and completion
+99|Export charts or share them with your team
+100|Learn more
+101|Animated workflow
+102|Put your results on the map
+103|Overlay data layers with filters and legends
+104|Spot patterns that tables and charts hide
+105|Works with ArcGIS and GeoServer
+106|Learn more
+107|Animated workflow
+108|Results framework
+109|Your logframe,
+110|built step by step
+111|Scroll to watch a results framework assemble. In DELTA, every level stays linked, so a number entered in the field rolls up to the goal. Values shown are illustrative.
+112|Goal
+113|The long-term change you contribute to.
+114|Outcomes
+115|The changes your intervention delivers.
+116|Outputs
+117|The products and services produced.
+118|Indicators
+119|Baselines, targets and actuals that prove progress.
+120|Goal · Improved health outcomes
+121|Outcome 1 · Access to care
+122|Outcome 2 · Quality of care
+123|Output 1.1
+124|Output 1.2
+125|Output 2.1
+126|Output 2.2
+127|Indicator
+128|Indicator
+129|Indicator
+130|Indicator
+131|Global footprint
+132|Trusted in
+133|50+ countries
+134|From health system reconstruction in Central Africa to indigenous land management in Australia. Hover a pin to see the story.
+135|Solutions
+136|An M&amp;E solution for
+137|every organisation
+138|Shared cloud subscription or deployment on your own servers. Quotes are tailored to your programme.
+139|PMU
+140|Project Management Units
+141|Annual work plan and budget, indicators, mobile data collection and dashboards for coordination units.
+142|See PMU
+143|OSAPP
+144|Public administration
+145|Plan, rank and track public investments by sector, location and funding source.
+146|See OSAPP
+147|NGO
+148|NGOs
+149|Share information in real time with partners, donors and agencies.
+150|See NGO
+151|CUSTOM
+152|Custom solution
+153|Built around your information needs and deployed on your server if you prefer.
+154|See Custom
+155|Get inspired by our customers
+156|Trusted by
+157|MEL professionals
+158|Leila Nadjeb
+159|MEL professional, Algeria
+160|Abdoulaye Diop
+161|MEL professional, Senegal
+162|Francisco Pereira
+163|Project Coordinator, Brazil
+164|L
+165|“I work with a team across the country, and we are able to work collaboratively and seamlessly on our database through DELTA.”
+166|Leila Nadjeb
+167|MEL professional, Algeria
+168|A
+169|“DELTA is the best investment for precise and effective Result Based Management. I go beyond activities and outputs to focus on outcomes and impact.”
+170|Abdoulaye Diop
+171|MEL professional, Senegal
+172|F
+173|“As a field manager, I need my data to follow me and be readily accessible. DELTA lets me log information on the go.”
+174|Francisco Pereira
+175|Project Coordinator, Brazil
+176|Customer stories
+177|A field-proven solution,
+178|in the field
+179|Previous
+180|Next
+181|IFRC · Central African Republic
+182|Rebuilding the health system on one platform
+183|DELTA manages planning, development and monitoring of a reconstruction project backed by KfW, with documents and data centralised.
+184|Read the story →
+185|Planning Institute of Jamaica
+186|Real-time reporting across communities
+187|A web portal where users plan, track and report on projects, while the Secretariat watches key indicators across the programme.
+188|Read the story →
+189|Sahara and Sahel Observatory · Tunisia
+190|One view over 12 countries and a US$1.1bn fund
+191|Real-time monitoring and accessible visualisations to track the BRICKS initiative and distribute resources.
+192|Read the story →
+193|ADERIZ · Côte d’Ivoire
+194|From manual collection to real-time indicators
+195|Fewer errors, time saved, and a live view to spot underperforming areas and correct quickly.
+196|Read the story →
+197|SWEDD · UNFPA, Senegal
+198|Empowering women across the Sahel, with data
+199|Streamlined processing of data from interventions in several regions, and easier financial management across countries.
+200|Read the story →
+201|All stories
+202|Ten organisations, one platform
+203|IFRC, PIOJ, SOS Sahel, NSWALC, CORAF, OSS, ADERIZ, Footsteps, SWEDD and PDAC.
+204|See all customer stories →
+205|Resources
+206|Ideas to run
+207|better M&amp;E
+208|Fresh thinking from the DELTA blog, plus a full learning centre.
+209|Blog
+210|The true cost of running M&amp;E on Excel
+211|On the budget line, the spreadsheet costs nothing. The cost appears elsewhere.
+212|Read article →
+213|Blog
+214|Theory of change: what it is really for, beyond the diagram
+215|Reduced to a diagram produced for a donor, it loses most of its value.
+216|Read article →
+217|Blog
+218|More data, fewer decisions: why M&amp;E rarely steers projects
+219|Projects produce more data than ever, yet it steers almost nothing.
+220|Read article →
+221|Browse all resources
+222|FAQ
+223|Questions,
+224|answered
+225|How long does it take to go live?
+226|Deployment takes between 1 and 5 weeks depending on the hosting mode you choose and how much configuration your framework needs, followed by webinars and local support.
+227|Cloud or on-premise?
+228|On the cloud, DELTA runs on a shared, highly secure, fault-tolerant server with automatic upgrades and online support under a service level agreement. On-premise, it is deployed on your own servers, configured to your needs.
+229|Can teams collect data offline?
+230|Yes. The DELTA mobile app for Android lets you load your forms, work without a connection, then swipe a form to send its records to your organisation’s database. ODK and Kobo data can also be imported.
+231|Which languages are supported?
+232|English, French, Arabic, Spanish and Portuguese.
+233|Who is DELTA built for?
+234|Project management units, public administrations, NGOs and international agencies, with solutions named PMU, OSAPP, NGO and Custom.
+235|Get started
+236|Ready to make your results
+237|visible?
+238|Tell us about your programme. You will get a tailored demo and a quote for the cloud or on-premise deployment that fits.
+239|Request a demo
+240|Download the brochure

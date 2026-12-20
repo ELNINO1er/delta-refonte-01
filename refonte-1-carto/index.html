@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DELTA Monitoring — Le logiciel idéal de suivi et d’évaluation</title>
+<meta name="description" content="Portefeuille, plans de travail, indicateurs, collecte de données, tableaux de bord et SIG sur une seule plateforme. Cloud ou sur site, en service en 1 à 5 semaines.">
+<link rel="alternate" hreflang="fr" href="index.html"><link rel="alternate" hreflang="en" href="en/index.html">
+<meta name="theme-color" content="#0b2540">
+<link rel="icon" href="../assets/delta-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css?v=mxt04aqp">
+</head>
+<body class="pg-home">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol>
+<symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+<symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2.5"/><path d="M11 18h2"/></symbol>
+<symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 22s7-6.5 7-12a7 7 0 1 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M3 5h7a2 2 0 0 1 2 2v13a2 2 0 0 0-2-2H3zM21 5h-7a2 2 0 0 0-2 2v13a2 2 0 0 1 2-2h7z"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+<symbol id="i-cloud" viewBox="0 0 24 24"><path d="M7 18a4.5 4.5 0 0 1-.5-9A6 6 0 0 1 18 9.5 4 4 0 0 1 17.5 18z"/></symbol>
+<symbol id="i-server" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="6" rx="1.5"/><rect x="3" y="14" width="18" height="6" rx="1.5"/><path d="M7 7h.01M7 17h.01"/></symbol>
+<symbol id="i-building" viewBox="0 0 24 24"><path d="M4 21V5l8-2v18M12 9h8v12M4 21h16M8 8v.01M8 12v.01M8 16v.01M16 13v.01M16 17v.01"/></symbol>
+<symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 20a6 6 0 0 0-3-5.2"/></symbol>
+<symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-8-4.7-8-10.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8 2.5C20 15.3 12 20 12 20z"/></symbol>
+<symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.5 6a4 4 0 0 0 3.5 5.5l-8 8a2 2 0 0 1-3-3l8-8A4 4 0 0 0 14.5 6z"/></symbol>
+<symbol id="i-file" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 13h6M9 17h6"/></symbol>
+<symbol id="i-play" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M10 8.5l6 3.5-6 3.5z"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+<symbol id="i-chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
+</defs></svg>
+<div class="progress" id="progress"></div>
+
+<div class="ann" id="ann"><b>Nouveau</b><span>Pourquoi le suivi-évaluation pilote rarement les projets, et comment y remédier.</span><a href="https://delta-monitoring.com/more-data-fewer-decisions-why-me-rarely-steers-projects/" target="_blank" rel="noopener">Lire l’article →</a><button class="ann-x" id="annx" aria-label="Fermer l’annonce">×</button></div>
+
+<header class="nav" id="nav">
+  <div class="nav-in">
+    <a class="brand" href="index.html" aria-label="DELTA Monitoring"><img src="../assets/delta-logo.png" alt="DELTA Monitoring" width="100" height="30"></a>
+    <nav class="menu" id="links" aria-label="Navigation principale">
+      <ul>
+        <li class="mi"><button class="ml" aria-expanded="false" aria-haspopup="true">Plateforme<svg class="chev"><use href="#i-chev"/></svg></button>
+          <div class="dd dd-platform"><div class="dd-grid">
+            <div><span class="dd-h">Modules clés</span>
+              <a class="di" style="--i:1" href="features.html"><span class="ic"><svg><use href="#i-grid"/></svg></span><span><b>Vue d’ensemble</b><small>Toute la plateforme en un coup d’œil</small></span></a>
+              <a class="di" style="--i:2" href="features.html#portfolio"><span class="ic"><svg><use href="#i-building"/></svg></span><span><b>Portefeuille</b><small>Tous vos projets au même endroit</small></span></a>
+              <a class="di" style="--i:3" href="features.html#management"><span class="ic"><svg><use href="#i-cal"/></svg></span><span><b>Gestion</b><small>Plans de travail, budgets et fonds</small></span></a>
+              <a class="di" style="--i:4" href="features.html#indicators"><span class="ic"><svg><use href="#i-target"/></svg></span><span><b>Indicateurs</b><small>Valeurs de base, cibles et réalisations</small></span></a></div>
+            <div><span class="dd-h">Analyse &amp; contrôle</span>
+              <a class="di" style="--i:2" href="features.html#collection"><span class="ic"><svg><use href="#i-phone"/></svg></span><span><b>Collecte de données</b><small>En ligne et hors ligne, application mobile</small></span></a>
+              <a class="di" style="--i:3" href="features.html#dashboards"><span class="ic"><svg><use href="#i-chart"/></svg></span><span><b>Tableaux de bord</b><small>Des rapports qui se rédigent seuls</small></span></a>
+              <a class="di" style="--i:4" href="features.html#gis"><span class="ic"><svg><use href="#i-pin"/></svg></span><span><b>Cartographie SIG</b><small>Les résultats là où ils se produisent</small></span></a>
+              <a class="di" style="--i:5" href="features.html#learning"><span class="ic"><svg><use href="#i-book"/></svg></span><span><b>Apprentissage</b><small>Connaissances et communautés</small></span></a>
+              <a class="di" style="--i:6" href="features.html#admin"><span class="ic"><svg><use href="#i-shield"/></svg></span><span><b>Administration</b><small>Utilisateurs, circuits de validation, piste d’audit</small></span></a></div>
+            <div class="dd-side"><b>Déployez à votre façon</b><p>Abonnement cloud partagé ou vos propres serveurs. En service en 1 à 5 semaines.</p><div class="mini"><span>Cloud</span><span>Sur site</span></div><div class="mini"><span>ArcGIS</span><span>GeoServer</span><span>ODK</span><span>Kobo</span></div><a class="link" href="contact.html">Voir une démo en direct <svg><use href="#i-arrow"/></svg></a></div>
+          </div></div></li>
+        <li class="mi"><button class="ml" aria-expanded="false" aria-haspopup="true">Solutions<svg class="chev"><use href="#i-chev"/></svg></button>
+          <div class="dd dd-solutions"><div class="dd-grid">
+            <div><span class="dd-h">Par organisation</span>
+              <a class="di" style="--i:1" href="solutions.html#pmu"><span class="ic"><svg><use href="#i-users"/></svg></span><span><b>PMU</b><small>Unités de gestion de projet</small></span></a>
+              <a class="di" style="--i:2" href="solutions.html#osapp"><span class="ic"><svg><use href="#i-building"/></svg></span><span><b>OSAPP</b><small>Administration publique</small></span></a>
+              <a class="di" style="--i:3" href="solutions.html#ngo"><span class="ic"><svg><use href="#i-heart"/></svg></span><span><b>ONG</b><small>Partagez avec bailleurs et partenaires</small></span></a>
+              <a class="di" style="--i:4" href="solutions.html#custom"><span class="ic"><svg><use href="#i-wrench"/></svg></span><span><b>Sur mesure</b><small>Conçue autour de vos besoins</small></span></a></div>
+            <div><span class="dd-h">Par besoin</span>
+              <a class="di" style="--i:2" href="features.html#indicators"><span class="ic"><svg><use href="#i-target"/></svg></span><span><b>Cadre de résultats</b><small>Cadre logique et indicateurs</small></span></a>
+              <a class="di" style="--i:3" href="features.html#management"><span class="ic"><svg><use href="#i-cal"/></svg></span><span><b>Plan de travail &amp; budget</b><small>Suivi du PTBA</small></span></a>
+              <a class="di" style="--i:4" href="features.html#collection"><span class="ic"><svg><use href="#i-phone"/></svg></span><span><b>Données terrain</b><small>Mobile et hors ligne</small></span></a>
+              <a class="di" style="--i:5" href="features.html#gis"><span class="ic"><svg><use href="#i-pin"/></svg></span><span><b>Géospatial</b><small>Cartographiez vos résultats</small></span></a></div>
+            <div><span class="dd-h">Hébergement &amp; offres</span>
+              <a class="di" style="--i:3" href="solutions.html#hosting"><span class="ic"><svg><use href="#i-cloud"/></svg></span><span><b>Cloud</b><small>Partagé, disponibilité de 99,97 %</small></span></a>
+              <a class="di" style="--i:4" href="solutions.html#hosting"><span class="ic"><svg><use href="#i-server"/></svg></span><span><b>Sur site</b><small>Sur vos propres serveurs</small></span></a>
+              <a class="di" style="--i:5" href="contact.html"><span class="ic"><svg><use href="#i-mail"/></svg></span><span><b>Demander un devis</b><small>Adapté à votre programme</small></span></a></div>
+          </div></div></li>
+        <li class="mi"><button class="ml" aria-expanded="false" aria-haspopup="true">Clients<svg class="chev"><use href="#i-chev"/></svg></button>
+          <div class="dd dd-customers"><div class="dd-grid">
+            <div><span class="dd-h">Témoignages clients</span>
+              <a class="di" style="--i:1" href="case-studies.html#ifrc"><span class="ic"><svg><use href="#i-heart"/></svg></span><span><b>FICR</b><small>Reconstruire la santé en République centrafricaine</small></span></a>
+              <a class="di" style="--i:2" href="case-studies.html#oss"><span class="ic"><svg><use href="#i-pin"/></svg></span><span><b>Observatoire du Sahara et du Sahel</b><small>12 pays, une seule vue</small></span></a>
+              <a class="di" style="--i:3" href="case-studies.html#pioj"><span class="ic"><svg><use href="#i-building"/></svg></span><span><b>Planning Institute of Jamaica</b><small>Rapports communautaires en temps réel</small></span></a>
+              <a class="di" style="--i:4" href="case-studies.html#aderiz"><span class="ic"><svg><use href="#i-chart"/></svg></span><span><b>ADERIZ</b><small>Du manuel au temps réel</small></span></a>
+              <a class="link" href="case-studies.html" style="margin-top:8px">Tous les témoignages clients <svg><use href="#i-arrow"/></svg></a></div>
+            <div class="dd-quote"><p>« DELTA est le meilleur investissement pour une gestion axée sur les résultats précise et efficace. »</p><small>Abdoulaye Diop, professionnel du suivi-évaluation, Sénégal</small><a href="case-studies.html">Lire les témoignages →</a></div>
+          </div></div></li>
+        <li class="mi"><button class="ml" aria-expanded="false" aria-haspopup="true">Ressources<svg class="chev"><use href="#i-chev"/></svg></button>
+          <div class="dd dd-resources r"><div class="dd-grid">
+            <div><span class="dd-h">Apprendre</span>
+              <a class="di" style="--i:1" href="resources.html"><span class="ic"><svg><use href="#i-file"/></svg></span><span><b>Blog &amp; guides</b><small>Articles sur le suivi-évaluation</small></span></a>
+              <a class="di" style="--i:2" href="https://doc.delta-monitoring.com/en/" target="_blank" rel="noopener"><span class="ic"><svg><use href="#i-book"/></svg></span><span><b>Centre d’apprentissage</b><small>Documentation par module</small></span></a>
+              <a class="di" style="--i:3" href="https://doc.delta-monitoring.com/en/kb/videos/webinars/" target="_blank" rel="noopener"><span class="ic"><svg><use href="#i-play"/></svg></span><span><b>Webinaires</b><small>Vidéos et formations</small></span></a></div>
+            <div><span class="dd-h">Échanger</span>
+              <a class="di" style="--i:2" href="contact.html"><span class="ic"><svg><use href="#i-mail"/></svg></span><span><b>Contact</b><small>Parler à l’équipe</small></span></a>
+              <a class="di" style="--i:3" href="https://deltagis.ca/" target="_blank" rel="noopener"><span class="ic"><svg><use href="#i-building"/></svg></span><span><b>DeltaGIS</b><small>L’éditeur</small></span></a>
+              <a class="di" style="--i:4" href="https://delta-monitoring.com/wp-content/uploads/2023/07/DELTA-Monitoring-for-Monitoring-and-Evaluation-ME-Measure-Impact_.pdf" target="_blank" rel="noopener"><span class="ic"><svg><use href="#i-file"/></svg></span><span><b>Brochure</b><small>PDF, modules et solutions</small></span></a></div>
+            <div class="dd-side"><b>Dernier article</b><p>Le vrai coût du suivi-évaluation sur Excel.</p><a class="link" href="https://delta-monitoring.com/the-true-cost-of-running-me-on-excel/" target="_blank" rel="noopener">Lire maintenant <svg><use href="#i-arrow"/></svg></a></div>
+          </div></div></li>
+      </ul>
+      <div class="m-cta"><a class="btn btn-ghost sm" href="contact.html">Demander une démo</a><a class="btn btn-primary sm" href="contact.html">Demander un devis</a></div>
+    </nav>
+    <div class="nav-cta"><a class="lang" href="en/index.html" hreflang="en" lang="en" aria-label="English version"><b>FR</b> · EN</a><a class="btn btn-ghost sm" href="contact.html">Demander une démo</a><a class="btn btn-primary sm magnetic" href="contact.html">Demander un devis</a></div>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><i></i><i></i><i></i></button>
+  </div>
+</header>
+
+<main id="main">
+<!-- HERO -->
+<section class="hero">
+  <canvas class="hero-bg" data-map="gap:9,alpha:.3" aria-hidden="true"></canvas>
+  <div class="wrap hero-in">
+    <div class="pill rv"><b>S&amp;E</b><span class="dot"></span> Utilisé dans plus de 50 pays</div>
+    <h1 class="sp">Le logiciel idéal pour le <em>suivi</em> <em>&amp;</em> <em>l’évaluation</em></h1>
+    <p class="hero-sub rv">Planifiez, suivez et rendez compte sur une seule plateforme, qui fonctionne sur <span class="typer" id="typer" data-w="le cloud|vos propres serveurs|tout appareil Android|les sites hors ligne"></span></p>
+    <div class="hero-cta rv"><a class="btn btn-primary lg magnetic" href="contact.html">Demander une démo <span class="arr">→</span></a><a class="btn btn-ghost lg magnetic" href="features.html">Découvrir la plateforme</a></div>
+    <p class="hero-trust rv">English · Français · العربية · Español · Português &nbsp;·&nbsp; En service en 1 à 5 semaines</p>
+    <div class="stage rv">
+      <div class="fchip a"><span class="ic"><svg><use href="#i-phone"/></svg></span><div><b>Hors ligne</b>collecte de données mobile</div></div>
+      <div class="fchip b"><span class="ic"><svg><use href="#i-shield"/></svg></span><div><b>99.97%</b>de disponibilité, SLA cloud</div></div>
+      <div class="fchip c"><span class="ic"><svg><use href="#i-pin"/></svg></span><div><b>SIG</b>résultats sur la carte</div></div>
+      <div class="device" id="heroDev">
+        <div class="dev-bar"><i></i><i></i><i></i><span>DELTA Monitoring · Portefeuille de projets</span></div>
+        <img src="assets/product/portfolio.png" alt="Écran du portefeuille DELTA Monitoring avec fiches projet, filtres de statut et recherche" width="1917" height="988" fetchpriority="high">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LOGOS -->
+<section class="logos">
+  <p>Financé et approuvé par les organisations qui font le développement</p>
+  <div class="mq"><div class="mq-t"><span>Banque mondiale</span><span>Banque africaine de développement</span><span>Union européenne</span><span>FIDA</span><span>Banque asiatique de développement</span><span>Banque islamique de développement</span></div></div>
+  <div class="mq rev"><div class="mq-t"><span>FICR</span><span>CORAF</span><span>UNFPA · SWEDD</span><span>Planning Institute of Jamaica</span><span>SOS Sahel</span><span>Observatoire du Sahara et du Sahel</span><span>ADERIZ</span><span>Footsteps Africa</span><span>NSW Aboriginal Land Council</span></div></div>
+</section>
+
+<!-- STATEMENT + STATS -->
+<section class="sec white">
+  <div class="wrap">
+    <p class="eyebrow rv">Pourquoi DELTA</p>
+    <p class="stmt">Tableurs, dossiers dispersés et rapports tardifs masquent ce que vos projets accomplissent. DELTA vous offre <span class="k">une seule plateforme</span> pour planifier, collecter, analyser et rendre compte, du cadre logique au terrain, et du terrain au bailleur.</p>
+    <div class="stats">
+      <div class="stat rv"><b data-count="50" data-suf="+">0</b><span>pays où DELTA est utilisé</span></div>
+      <div class="stat rv"><b data-count="5" data-pre="1–">1–5</b><span>semaines pour être en service, cloud ou sur site</span></div>
+      <div class="stat rv"><b data-count="99.97" data-dec="2" data-suf="%">0</b><span>de disponibilité de la solution cloud</span></div>
+      <div class="stat rv"><b data-count="5">0</b><span>langues : EN, FR, AR, ES, PT</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ECOSYSTEM HUB -->
+<section class="sec light" id="ecosystem">
+  <div class="wrap hubwrap">
+    <div>
+      <p class="eyebrow rv">Écosystème</p>
+      <h2 class="h2 sp">Intégrez le suivi-évaluation aux outils <em>que vous utilisez déjà</em></h2>
+      <p class="lead rv">DELTA se place au centre de vos données : couches SIG, formulaires collectés sur le terrain, documents partagés et comptabilité alimentent un seul cadre de résultats, sans donnée laissée de côté.</p>
+      <ul class="checks rv" style="margin:24px 0 30px"><li>Importez les données ODK et Kobo</li><li>Utilisez ArcGIS et GeoServer pour les couches spatiales</li><li>Connectez vos documents SharePoint</li><li>Abonnement cloud ou vos propres serveurs</li></ul>
+      <a class="btn btn-primary magnetic rv" href="features.html">Découvrir la plateforme <span class="arr">→</span></a>
+    </div>
+    <div class="hub rv" id="hub">
+      <svg viewBox="0 0 100 100" aria-hidden="true">
+        <g class="spokes">
+          <path class="ln" d="M50 50 L50 11"/><path class="ln" d="M50 50 L86 30"/><path class="ln" d="M50 50 L86 70"/><path class="ln" d="M50 50 L50 89"/><path class="ln" d="M50 50 L14 70"/><path class="ln" d="M50 50 L14 30"/>
+          <path class="ln d" pathLength="1" d="M50 50 L50 11"/><path class="ln d" pathLength="1" d="M50 50 L86 30"/><path class="ln d" pathLength="1" d="M50 50 L86 70"/><path class="ln d" pathLength="1" d="M50 50 L50 89"/><path class="ln d" pathLength="1" d="M50 50 L14 70"/><path class="ln d" pathLength="1" d="M50 50 L14 30"/>
+        </g>
+        <g fill="#72bf44">
+          <circle r="1.1"><animateMotion dur="3.2s" repeatCount="indefinite" path="M50 50 L50 11"/></circle>
+          <circle r="1.1"><animateMotion dur="3.8s" begin="-1s" repeatCount="indefinite" path="M86 30 L50 50"/></circle>
+          <circle r="1.1"><animateMotion dur="3.4s" begin="-2s" repeatCount="indefinite" path="M50 50 L86 70"/></circle>
+          <circle r="1.1"><animateMotion dur="3.6s" begin="-.5s" repeatCount="indefinite" path="M50 89 L50 50"/></circle>
+          <circle r="1.1"><animateMotion dur="3.1s" begin="-1.6s" repeatCount="indefinite" path="M50 50 L14 70"/></circle>
+          <circle r="1.1"><animateMotion dur="3.9s" begin="-2.4s" repeatCount="indefinite" path="M14 30 L50 50"/></circle>
+        </g>
+      </svg>
+      <div class="core"><img src="../assets/delta-icon.png" alt="DELTA"></div>
+      <div class="sat" style="left:50%;top:9%">ArcGIS<small>Couches SIG</small></div>
+      <div class="sat" style="left:86%;top:28%">GeoServer<small>Services cartographiques</small></div>
+      <div class="sat" style="left:86%;top:72%">SharePoint<small>Documents</small></div>
+      <div class="sat" style="left:50%;top:91%">ODK<small>Formulaires terrain</small></div>
+      <div class="sat" style="left:14%;top:72%">Kobo<small>Formulaires terrain</small></div>
+      <div class="sat" style="left:14%;top:28%">Comptabilité<small>Finance</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURE TABS (autoplay) -->
+<section class="sec white" id="platform">
+  <div class="wrap">
+    <div class="head center"><p class="eyebrow rv">Une plateforme pour tous les utilisateurs</p><h2 class="h2 sp">Du portefeuille à la preuve, <em>dans un seul flux connecté</em></h2><p class="lead rv">Chaque module est connecté : un chiffre saisi sur le terrain remonte jusqu’à votre cadre de résultats. Les animations ci-dessous sont illustratives ; les vrais écrans sont sur la page Plateforme.</p></div>
+    <div data-ftabs data-dur="7000" class="rv">
+      <div class="ftabs" role="tablist">
+        <button class="ftab" role="tab">Portefeuille<small>Tous vos projets</small><i></i></button>
+        <button class="ftab" role="tab">Planification<small>Activités et budgets</small><i></i></button>
+        <button class="ftab" role="tab">Indicateurs<small>De la base à la cible</small><i></i></button>
+        <button class="ftab" role="tab">Tableaux de bord<small>Générés automatiquement</small><i></i></button>
+        <button class="ftab" role="tab">SIG<small>Résultats sur une carte</small><i></i></button>
+      </div>
+      <div class="fpane"><div><h3>Voyez tous vos projets au même endroit</h3><ul class="checks"><li>Vues liste, carte et tableau de bord</li><li>Filtrez par statut : non démarré, actif, suspendu, terminé</li><li>Indicateurs transversaux pour des initiatives similaires</li></ul><a class="link" href="features.html#portfolio">En savoir plus <svg><use href="#i-arrow"/></svg></a></div><div class="fshot flow" data-flow="portfolio" role="img" aria-label="Flux animé"></div></div>
+      <div class="fpane"><div><h3>Planifiez activités et budgets</h3><ul class="checks"><li>Planification globale ou pluriannuelle</li><li>Plan de travail et budget annuel (PTBA)</li><li>Plans à court terme par semestre, trimestre ou mois</li></ul><a class="link" href="features.html#management">En savoir plus <svg><use href="#i-arrow"/></svg></a></div><div class="fshot flow" data-flow="planning" role="img" aria-label="Flux animé"></div></div>
+      <div class="fpane"><div><h3>Suivez les indicateurs de la base à la cible</h3><ul class="checks"><li>Une hiérarchie logique d’objectifs, d’effets et de produits</li><li>Calculateur intégré pour vos formules d’indicateurs</li><li>Rapports prêts à l’emploi et vue du cadre de résultats</li></ul><a class="link" href="features.html#indicators">En savoir plus <svg><use href="#i-arrow"/></svg></a></div><div class="fshot flow" data-flow="indicators" role="img" aria-label="Flux animé"></div></div>
+      <div class="fpane"><div><h3>Des tableaux de bord qui se construisent seuls</h3><ul class="checks"><li>Analyse des activités, du budget et des indicateurs</li><li>Jauges de % du budget, % de la cible et achèvement</li><li>Exportez les graphiques ou partagez-les avec votre équipe</li></ul><a class="link" href="features.html#dashboards">En savoir plus <svg><use href="#i-arrow"/></svg></a></div><div class="fshot flow" data-flow="dashboards" role="img" aria-label="Flux animé"></div></div>
+      <div class="fpane"><div><h3>Mettez vos résultats sur la carte</h3><ul class="checks"><li>Superposez des couches de données avec filtres et légendes</li><li>Repérez les tendances que tableaux et graphiques cachent</li><li>Compatible avec ArcGIS et GeoServer</li></ul><a class="link" href="features.html#gis">En savoir plus <svg><use href="#i-arrow"/></svg></a></div><div class="fshot flow" data-flow="gis" role="img" aria-label="Flux animé"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- LOGFRAME (pinned) -->
+<section class="lf" id="logframe">
+  <div class="lf-in">
+    <div>
+      <p class="eyebrow">Cadre de résultats</p>
+      <h2 class="h2">Votre cadre logique, <em>construit étape par étape</em></h2>
+      <p class="lead" style="font-size:16px">Faites défiler pour voir un cadre de résultats se construire. Dans DELTA, chaque niveau reste relié : un chiffre saisi sur le terrain remonte jusqu’à l’objectif. Les valeurs affichées sont illustratives.</p>
+      <ol id="lfsteps">
+        <li class="on"><b>Objectif</b>Le changement à long terme auquel vous contribuez.</li>
+        <li><b>Effets</b>Les changements que votre intervention produit.</li>
+        <li><b>Produits</b>Les biens et services réalisés.</li>
+        <li><b>Indicateurs</b>Valeurs de base, cibles et réalisations qui prouvent les progrès.</li>
+      </ol>
+    </div>
+    <div class="lf-scroll">
+      <div class="lf-stage" id="lfstage">
+        <svg id="lfsvg" viewBox="0 0 1000 400" preserveAspectRatio="none" aria-hidden="true"></svg>
+        <div class="node g" data-id="g" data-s="1" style="left:50%;top:9%">Objectif · Meilleurs résultats de santé</div>
+        <div class="node o" data-id="o1" data-p="g" data-s="2" style="left:27%;top:34%">Effet 1 · Accès aux soins</div>
+        <div class="node o" data-id="o2" data-p="g" data-s="2" style="left:73%;top:34%">Effet 2 · Qualité des soins</div>
+        <div class="node p" data-id="p1" data-p="o1" data-s="3" style="left:12.5%;top:60%">Produit 1.1</div>
+        <div class="node p" data-id="p2" data-p="o1" data-s="3" style="left:37.5%;top:60%">Produit 1.2</div>
+        <div class="node p" data-id="p3" data-p="o2" data-s="3" style="left:62.5%;top:60%">Produit 2.1</div>
+        <div class="node p" data-id="p4" data-p="o2" data-s="3" style="left:87.5%;top:60%">Produit 2.2</div>
+        <div class="node i" data-id="i1" data-p="p1" data-s="4" style="left:12.5%;top:86%">Indicateur<span class="pb"><s style="--p:78%"></s></span></div>
+        <div class="node i" data-id="i2" data-p="p2" data-s="4" style="left:37.5%;top:86%">Indicateur<span class="pb"><s style="--p:54%"></s></span></div>
+        <div class="node i" data-id="i3" data-p="p3" data-s="4" style="left:62.5%;top:86%">Indicateur<span class="pb"><s style="--p:91%"></s></span></div>
+        <div class="node i" data-id="i4" data-p="p4" data-s="4" style="left:87.5%;top:86%">Indicateur<span class="pb"><s style="--p:36%"></s></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WORLD MAP -->
+<section class="sec mapsec">
+  <div class="wrap">
+    <div class="head center"><p class="eyebrow rv">Présence mondiale</p><h2 class="h2 sp">Une confiance dans <em>plus de 50 pays</em></h2><p class="lead rv">De la reconstruction du système de santé en Afrique centrale à la gestion des terres autochtones en Australie. Survolez un point pour lire l’histoire.</p></div>
+    <div class="worldmap rv"><canvas id="wmCanvas" aria-hidden="true"></canvas><div class="wm-tip" role="status"></div></div>
+    <div class="wm-list rv" id="wmList"></div>
+  </div>
+</section>
+
+<!-- SOLUTIONS -->
+<section class="sec white" id="solutions">
+  <div class="wrap">
+    <div class="head center"><p class="eyebrow rv">Solutions</p><h2 class="h2 sp">Une solution de suivi-évaluation pour <em>chaque organisation</em></h2><p class="lead rv">Abonnement cloud partagé ou déploiement sur vos propres serveurs. Les devis sont adaptés à votre programme.</p></div>
+    <div class="sgrid">
+      <article class="scard rv"><span class="ico"><svg><use href="#i-users"/></svg></span><small>PMU</small><h3>Unités de gestion de projet</h3><p>Plan de travail et budget annuels, indicateurs, collecte mobile et tableaux de bord pour les unités de coordination.</p><a class="link" href="solutions.html#pmu">Voir PMU <svg><use href="#i-arrow"/></svg></a></article>
+      <article class="scard rv"><span class="ico"><svg><use href="#i-building"/></svg></span><small>OSAPP</small><h3>Administration publique</h3><p>Planifiez, hiérarchisez et suivez les investissements publics par secteur, lieu et source de financement.</p><a class="link" href="solutions.html#osapp">Voir OSAPP <svg><use href="#i-arrow"/></svg></a></article>
+      <article class="scard rv"><span class="ico"><svg><use href="#i-heart"/></svg></span><small>ONG</small><h3>ONG</h3><p>Partagez l’information en temps réel avec partenaires, bailleurs et agences.</p><a class="link" href="solutions.html#ngo">Voir ONG <svg><use href="#i-arrow"/></svg></a></article>
+      <article class="scard rv"><span class="ico"><svg><use href="#i-wrench"/></svg></span><small>SUR MESURE</small><h3>Solution sur mesure</h3><p>Conçue autour de vos besoins d’information et déployée sur votre serveur si vous le souhaitez.</p><a class="link" href="solutions.html#custom">Voir Sur mesure <svg><use href="#i-arrow"/></svg></a></article>
+    </div>
+  </div>
+</section>
+
+<!-- CUSTOMERS -->
+<section class="sec dark">
+  <div class="wrap">
+    <div class="head"><p class="eyebrow rv">Inspirez-vous de nos clients</p><h2 class="h2 sp">Plébiscité par les <em>professionnels du suivi-évaluation</em></h2></div>
+    <div class="qslider rv" data-qs>
+      <div class="qnav"><button>Leila Nadjeb<small>Professionnelle du suivi-évaluation, Algérie</small></button><button>Abdoulaye Diop<small>Professionnel du suivi-évaluation, Sénégal</small></button><button>Francisco Pereira<small>Coordinateur de projet, Brésil</small></button></div>
+      <div class="qpanes">
+        <div class="qpane"><div class="qi">L</div><p class="q">« Je travaille avec une équipe répartie dans tout le pays, et grâce à DELTA nous collaborons sur notre base de données de façon fluide. »</p><b>Leila Nadjeb</b><span>Professionnelle du suivi-évaluation, Algérie</span></div>
+        <div class="qpane"><div class="qi">A</div><p class="q">« DELTA est le meilleur investissement pour une gestion axée sur les résultats précise et efficace. J’aborde plus que les activités et les produits : je me concentre sur les effets et l’impact. »</p><b>Abdoulaye Diop</b><span>Professionnel du suivi-évaluation, Sénégal</span></div>
+        <div class="qpane"><div class="qi">F</div><p class="q">« En tant que responsable de terrain, mes données doivent me suivre et rester accessibles. DELTA me permet de saisir l’information en déplacement. »</p><b>Francisco Pereira</b><span>Coordinateur de projet, Brésil</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec light" style="padding-top:80px;padding-bottom:70px">
+  <div class="wrap"><div class="head" style="margin-bottom:24px"><p class="eyebrow rv">Témoignages clients</p><h2 class="h2 sp">Une solution éprouvée, <em>sur le terrain</em></h2></div></div>
+  <div class="story-nav" data-track="#st1"><button data-d="-1" aria-label="Précédent">←</button><button data-d="1" aria-label="Suivant">→</button></div>
+  <div class="story-track" id="st1">
+    <article class="story"><small>FICR · République centrafricaine</small><h3>Reconstruire le système de santé sur une seule plateforme</h3><p>DELTA gère la planification, le développement et le suivi d’un projet de reconstruction soutenu par la KfW, avec documents et données centralisés.</p><a class="more" href="case-studies.html#ifrc">Lire le témoignage →</a></article>
+    <article class="story"><small>Planning Institute of Jamaica</small><h3>Des rapports en temps réel entre communautés</h3><p>Un portail web où les utilisateurs planifient, suivent et rendent compte des projets, tandis que le Secrétariat surveille les indicateurs clés du programme.</p><a class="more" href="case-studies.html#pioj">Lire le témoignage →</a></article>
+    <article class="story"><small>Observatoire du Sahara et du Sahel · Tunisie</small><h3>Une seule vue sur 12 pays et un fonds de 1,1 Md US$</h3><p>Un suivi en temps réel et des visualisations accessibles pour suivre l’initiative BRICKS et répartir les ressources.</p><a class="more" href="case-studies.html#oss">Lire le témoignage →</a></article>
+    <article class="story"><small>ADERIZ · Côte d’Ivoire</small><h3>De la collecte manuelle aux indicateurs en temps réel</h3><p>Moins d’erreurs, du temps gagné et une vue en direct pour repérer les zones en retard et corriger vite.</p><a class="more" href="case-studies.html#aderiz">Lire le témoignage →</a></article>
+    <article class="story"><small>SWEDD · UNFPA, Sénégal</small><h3>Autonomiser les femmes du Sahel, grâce aux données</h3><p>Un traitement simplifié des données d’interventions dans plusieurs régions et une gestion financière facilitée entre les pays.</p><a class="more" href="case-studies.html#swedd">Lire le témoignage →</a></article>
+    <article class="story"><small>Tous les témoignages</small><h3>Dix organisations, une seule plateforme</h3><p>FICR, PIOJ, SOS Sahel, NSWALC, CORAF, OSS, ADERIZ, Footsteps, SWEDD et PDAC.</p><a class="more" href="case-studies.html">Voir tous les témoignages clients →</a></article>
+  </div>
+</section>
+
+<!-- RESOURCES + FAQ -->
+<section class="sec white">
+  <div class="wrap">
+    <div class="head center"><p class="eyebrow rv">Ressources</p><h2 class="h2 sp">Des idées pour mener un <em>meilleur suivi-évaluation</em></h2><p class="lead rv">Des réflexions neuves issues du blog DELTA, et un centre d’apprentissage complet.</p></div>
+    <div class="posts">
+      <a class="post rv" href="https://delta-monitoring.com/the-true-cost-of-running-me-on-excel/" target="_blank" rel="noopener"><small>Blog</small><h3>Le vrai coût du suivi-évaluation sur Excel</h3><p>Sur la ligne budgétaire, le tableur ne coûte rien. Le coût apparaît ailleurs.</p><span class="go">Lire l’article →</span></a>
+      <a class="post rv" href="https://delta-monitoring.com/theory-of-change-what-it-is-really-for-beyond-the-diagram/" target="_blank" rel="noopener"><small>Blog</small><h3>Théorie du changement : à quoi elle sert vraiment, au-delà du schéma</h3><p>Réduite à un schéma produit pour un bailleur, elle perd l’essentiel de sa valeur.</p><span class="go">Lire l’article →</span></a>
+      <a class="post rv" href="https://delta-monitoring.com/more-data-fewer-decisions-why-me-rarely-steers-projects/" target="_blank" rel="noopener"><small>Blog</small><h3>Plus de données, moins de décisions : pourquoi le suivi-évaluation pilote rarement les projets</h3><p>Les projets produisent plus de données que jamais, mais elles ne pilotent presque rien.</p><span class="go">Lire l’article →</span></a>
+    </div>
+    <p class="center rv" style="margin-top:36px"><a class="btn btn-dark magnetic" href="resources.html">Parcourir toutes les ressources <span class="arr">→</span></a></p>
+  </div>
+</section>
+
+<section class="sec light">
+  <div class="wrap">
+    <div class="head center"><p class="eyebrow rv">FAQ</p><h2 class="h2 sp">Des questions, <em>des réponses</em></h2></div>
+    <div class="faq rv">
+      <div class="qa on"><button aria-expanded="true">Combien de temps faut-il pour être en service ?</button><div class="a" style="max-height:200px"><p>Le déploiement prend de 1 à 5 semaines selon le mode d’hébergement choisi et l’ampleur de la configuration de votre cadre, suivi de webinaires et d’un support local.</p></div></div>
+      <div class="qa"><button aria-expanded="false">Cloud ou sur site ?</button><div class="a"><p>Sur le cloud, DELTA tourne sur un serveur partagé, très sécurisé et tolérant aux pannes, avec mises à niveau automatiques et support en ligne dans le cadre d’un accord de niveau de service. Sur site, il est déployé sur vos propres serveurs, configuré selon vos besoins.</p></div></div>
+      <div class="qa"><button aria-expanded="false">Les équipes peuvent-elles collecter des données hors ligne ?</button><div class="a"><p>Oui. L’application mobile DELTA pour Android permet de charger vos formulaires, de travailler sans connexion, puis de glisser un formulaire pour envoyer ses enregistrements vers la base de données de votre organisation. Les données ODK et Kobo peuvent aussi être importées.</p></div></div>
+      <div class="qa"><button aria-expanded="false">Quelles langues sont prises en charge ?</button><div class="a"><p>Anglais, français, arabe, espagnol et portugais.</p></div></div>
+      <div class="qa"><button aria-expanded="false">À qui DELTA s’adresse-t-il ?</button><div class="a"><p>Aux unités de gestion de projet, administrations publiques, ONG et agences internationales, avec des solutions nommées PMU, OSAPP, ONG et Sur mesure.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-big">
+  <canvas data-map="gap:9,alpha:.3" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <p class="eyebrow rv">Commencer</p>
+    <h2 class="h2 sp">Prêt à rendre vos résultats <em>visibles ?</em></h2>
+    <p class="lead rv" style="margin:0 auto 38px">Parlez-nous de votre programme. Vous recevrez une démo adaptée et un devis pour le déploiement cloud ou sur site qui vous convient.</p>
+    <div class="hero-cta rv" style="margin:0"><a class="btn btn-primary lg magnetic" href="contact.html">Demander une démo <span class="arr">→</span></a><a class="btn btn-ghost lg magnetic" href="https://delta-monitoring.com/wp-content/uploads/2023/07/DELTA-Monitoring-for-Monitoring-and-Evaluation-ME-Measure-Impact_.pdf" target="_blank" rel="noopener">Télécharger la brochure</a></div>
+  </div>
+</section>
+
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <a class="brand" href="index.html"><img src="../assets/delta-logo.png" alt="DELTA Monitoring"></a>
+        <p class="foot-tag">Logiciel de suivi, d’évaluation, de redevabilité et d’apprentissage pour les projets et les programmes. Conçu par DeltaGIS.</p>
+        <a class="btn btn-primary sm" href="contact.html">Demander une démo</a>
+      </div>
+      <div><h5>Plateforme</h5><ul><li><a href="features.html">Fonctionnalités</a></li><li><a href="features.html#portfolio">Portefeuille</a></li><li><a href="features.html#indicators">Indicateurs</a></li><li><a href="features.html#gis">Cartographie SIG</a></li></ul></div>
+      <div><h5>Solutions</h5><ul><li><a href="solutions.html#pmu">PMU</a></li><li><a href="solutions.html#osapp">OSAPP</a></li><li><a href="solutions.html#ngo">ONG</a></li><li><a href="solutions.html#custom">Sur mesure</a></li></ul></div>
+      <div><h5>Ressources</h5><ul><li><a href="resources.html">Blog &amp; guides</a></li><li><a href="case-studies.html">Témoignages clients</a></li><li><a href="https://doc.delta-monitoring.com/en/" target="_blank" rel="noopener">Centre d’apprentissage</a></li><li><a href="https://delta-monitoring.com/wp-content/uploads/2023/07/DELTA-Monitoring-for-Monitoring-and-Evaluation-ME-Measure-Impact_.pdf" target="_blank" rel="noopener">Brochure (PDF)</a></li></ul></div>
+      <div><h5>Entreprise</h5><ul><li><a href="https://deltagis.ca/" target="_blank" rel="noopener">DeltaGIS</a></li><li><a href="contact.html">Contact</a></li><li><a href="https://delta-monitoring.com/privacy-policy/" target="_blank" rel="noopener">Politique de confidentialité</a></li><li><a href="https://delta-monitoring.com/terms-and-conditions/" target="_blank" rel="noopener">Conditions</a></li><li><a href="https://delta-monitoring.com/service-level-agreement/" target="_blank" rel="noopener">Accord de niveau de service</a></li><li><a href="mailto:contact@delta-monitoring.com">contact@delta-monitoring.com</a></li><li><a href="tel:+15147791591">+1 514 779 1591</a></li></ul></div>
+    </div>
+    <div class="foot-bot"><span>© 2026 DELTA · DeltaGIS. Tous droits réservés.</span><span>Français · <a href="en/index.html" hreflang="en" lang="en">English</a></span></div>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="js/core.js?v=mxt04aqp"></script>
+<script src="js/chat.js?v=mxt04aqp"></script>
+<script src="js/map.js?v=mxt04aqp"></script>
+<script src="js/flow.js?v=mxt04aqp"></script>
+<script src="js/home.js?v=mxt04aqp"></script>
+</body>
+</html>

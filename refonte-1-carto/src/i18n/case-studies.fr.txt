@@ -1,0 +1,125 @@
+0|Témoignages clients
+1|Une solution de suivi-évaluation éprouvée,
+2|sur le terrain
+3|Dix organisations racontent comment DELTA les aide à planifier, suivre et apprendre.
+4|Tous
+5|Agences internationales
+6|ONG
+7|Projets
+8|FICR · République centrafricaine
+9|Reconstruire le système de santé sur une seule plateforme
+10|Un projet de reconstruction du système de santé soutenu par la banque allemande KfW.
+11|Défi, solution, résultat
+12|Défi
+13|Après des années de troubles politiques et civils, le système de santé a subi de lourds revers. Piloter la reconstruction exigeait un système capable d’unifier les documents, de centraliser les données, de réaliser la plupart des analyses et d’assurer la transparence pour toutes les parties prenantes.
+14|Solution
+15|DELTA gère tous les aspects de l’initiative : planification, développement et suivi, avec les documents intégrés et les données centralisées.
+16|Résultat
+17|Plus d’efficacité et de transparence, avec activités, documents, données et communication avec les parties prenantes sur une seule plateforme.
+18|Planning Institute of Jamaica
+19|Programme de renouveau communautaire
+20|Des rapports en temps réel sur plusieurs projets dans des communautés instables.
+21|Défi, solution, résultat
+22|Défi
+23|Le programme, lancé en 2011, devait suivre plusieurs projets, collecter des données et rendre compte, alors que l’absence de rapports en temps réel empêchait les parties prenantes de suivre l’avancement.
+24|Solution
+25|Un portail web convivial : les utilisateurs inscrits planifient, suivent et rendent compte de leurs projets, tandis que le Secrétariat surveille les indicateurs clés sur l’ensemble des projets. Collecte, agrégation, analyse et rapports sont simplifiés.
+26|Résultat
+27|Le Secrétariat supervise les indicateurs critiques de tous les projets, avec des rapports en temps réel qui favorisent la transparence et la redevabilité.
+28|SOS Sahel · Région du Sahel
+29|Un seul système pour les projets, les indicateurs et les documents
+30|Une ONG qui intervient dans plusieurs pays du Sahel.
+31|Défi, solution, résultat
+32|Défi
+33|Une présence étendue et des projets variés rendaient difficiles la gestion des données et l’optimisation des flux de travail, avec un besoin de rapports fiables.
+34|Solution
+35|DELTA, entièrement configuré selon leurs besoins, intègre projets, indicateurs et documents, avec des circuits de validation clairement définis et un accès selon le niveau d’autorisation.
+36|Résultat
+37|Des flux de travail plus efficaces, une gestion des données simplifiée de la conception des formulaires à l’analyse, de meilleurs rapports et plus de redevabilité et de traçabilité.
+38|NSW Aboriginal Land Council · Australie
+39|Un suivi centralisé pour une organisation autochtone de premier plan
+40|Suivi en temps réel des programmes et des initiatives.
+41|Défi, solution, résultat
+42|Défi
+43|Sans système centralisé de gestion des données, il était difficile de suivre et d’évaluer efficacement les programmes et les initiatives.
+44|Solution
+45|DELTA gère de grands volumes de données, offre un suivi en temps réel et des analyses détaillées, et s’adapte facilement à l’organisation.
+46|Résultat
+47|Collecte, traitement et visualisation des données simplifiés, avec des rapports détaillés et à jour pour des décisions stratégiques rapides.
+48|CORAF · 23 pays
+49|Les systèmes nationaux de recherche rendent compte sur une seule plateforme
+50|Conseil ouest et centre africain pour la recherche et le développement agricoles.
+51|Défi, solution, résultat
+52|Défi
+53|Malgré de solides capacités de suivi-évaluation, le conseil rencontrait des difficultés de gestion des données et d’apprentissage.
+54|Solution
+55|Une plateforme en ligne de suivi, évaluation, redevabilité et apprentissage (MEAL) et de gestion des données, où le personnel et les membres des systèmes nationaux de recherche agricole accèdent aux indicateurs liés au plan opérationnel et les renseignent.
+56|Résultat
+57|Une meilleure gestion des données et de l’apprentissage, plus de transparence et de collaboration, et des décisions davantage fondées sur les données pour le plan opérationnel 2018–2022.
+58|Observatoire du Sahara et du Sahel · Tunisie
+59|Une seule vue sur 12 pays et un fonds de 1,1 milliard de dollars US
+60|L’initiative BRICKS, un vaste programme multi-pays.
+61|Défi, solution, résultat
+62|Défi
+63|L’ampleur, la diversité géographique et la complexité du programme dépassaient les outils traditionnels de suivi-évaluation.
+64|Solution
+65|Suivi en temps réel, analyses de données et visualisations accessibles pour suivre les initiatives dans 12 pays, gérer ressources et jalons, et produire des rapports.
+66|Résultat
+67|Identification plus rapide des obstacles opérationnels, rapports plus rapides, répartition optimisée des ressources et évaluation précise de l’impact des interventions.
+68|ADERIZ · Côte d’Ivoire
+69|De la collecte manuelle aux indicateurs en temps réel
+70|L’agence chargée de la Stratégie nationale de développement de la riziculture.
+71|Défi, solution, résultat
+72|Défi
+73|La collecte et le stockage manuels des données provoquaient des erreurs, retardaient les décisions et freinaient le suivi des progrès.
+74|Solution
+75|Une plateforme intégrée, de la collecte et du stockage à l’analyse et à la visualisation, avec suivi et rapports en temps réel.
+76|Résultat
+77|Des données plus exactes, moins d’erreurs, du temps et des ressources économisés, et une vision en temps réel pour repérer les zones en retard et corriger vite.
+78|Footsteps Africa · Malawi
+79|Mesurer l’impact sur l’eau, l’alimentation et l’égalité de genre
+80|Une ONG qui suit la chaîne de valeur de l’eau.
+81|Défi, solution, résultat
+82|Défi
+83|Des systèmes manuels rendaient difficile le suivi de la chaîne de valeur de l’eau et la mesure des progrès en matière d’accès à l’eau, de production alimentaire, de revenus et d’égalité de genre.
+84|Solution
+85|Collecte et analyse de données en temps réel, avec un suivi précis des indicateurs clés de performance.
+86|Résultat
+87|Des données plus exactes et des processus plus efficaces, avec géolocalisation, rapports automatisés et partage des données pour la transparence envers les parties prenantes.
+88|SWEDD · UNFPA, Sénégal
+89|Autonomiser les femmes du Sahel, grâce aux données
+90|Projet d’autonomisation des femmes et de dividende démographique au Sahel.
+91|Défi, solution, résultat
+92|Défi
+93|Un volume considérable de données issues d’interventions menées dans différentes régions, auxquelles s’ajoutent les données financières gérées par la coordination régionale pour l’ensemble des pays.
+94|Solution
+95|Le Secrétariat technique régional a utilisé DELTA pour suivre et évaluer le programme, partager l’information et communiquer entre parties prenantes.
+96|Résultat
+97|Traitement et analyse des données simplifiés, décisions plus rapides et gestion financière facilitée entre tous les pays.
+98|PDAC · République du Congo
+99|Le développement de l’agriculture commerciale, mesuré
+100|Améliorer la productivité et l’accès au marché des groupements de producteurs.
+101|Défi, solution, résultat
+102|Défi
+103|Faible productivité, accès limité au marché et soutien insuffisant aux entreprises agro-industrielles, avec des difficultés à assurer une mise en œuvre fluide et l’évaluation de l’impact.
+104|Solution
+105|DELTA pour mesurer l’avancement de la mise en œuvre, produire des indicateurs de résultats et d’impact, et partager les réalisations du projet avec les parties prenantes.
+106|Résultat
+107|Des outils de collecte spécialisés à chaque étape, pour que l’équipe repère et traite rapidement les difficultés et prenne des décisions éclairées.
+108|Témoignages
+109|Plébiscité par les
+110|professionnels du suivi-évaluation
+111|« Je travaille avec une équipe répartie dans tout le pays, et grâce à DELTA nous collaborons sur notre base de données de façon fluide. »
+112|Leila Nadjeb
+113|Professionnelle du suivi-évaluation, Algérie
+114|« DELTA est le meilleur investissement pour une gestion axée sur les résultats précise et efficace. J’aborde plus que les activités et les produits : je me concentre sur les effets et l’impact. »
+115|Abdoulaye Diop
+116|Professionnel du suivi-évaluation, Sénégal
+117|« En tant que responsable de terrain, mes données doivent me suivre et rester accessibles. DELTA me permet de saisir l’information en déplacement. »
+118|Francisco Pereira
+119|Coordinateur de projet, Brésil
+120|Votre programme pourrait être
+121|le prochain
+122|Parlez-nous de vos besoins et nous préparerons une démo adaptée.
+123|Demander une démo
+124|Découvrir les fonctionnalités

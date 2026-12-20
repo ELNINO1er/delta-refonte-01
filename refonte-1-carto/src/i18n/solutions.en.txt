@@ -1,0 +1,86 @@
+0|Solutions &amp; pricing
+1|An M&amp;E solution for
+2|every type of organisation
+3|Pricing plans adapted to all M&amp;E needs. Choose a shared cloud subscription or deployment on your own servers, and get a quote shaped around your programme.
+4|PMU
+5|Project Management Units
+6|Multi-projects and programmes, with the tools a coordination unit needs.
+7|Annual work plan and budget tracking
+8|Key performance indicators
+9|Indicators results framework
+10|Mobile data collection
+11|Analytics and dashboard automation
+12|Multimedia documents repository
+13|Knowledge management and sharing
+14|Communication and collaborative tools
+15|Get a quote
+16|OSAPP
+17|Public administration
+18|For institutions in charge of planning, monitoring and evaluating public investments.
+19|Tracking of preparation steps
+20|Planning
+21|Performance tracking by indicators and criteria
+22|Ranking by sector, location and funding source
+23|Investments tracking
+24|Geographic data visualisation
+25|Information sharing tools and users administration
+26|Customised landing page
+27|Get a quote
+28|NGO
+29|NGOs
+30|Share information in real time with partners, donors and agencies.
+31|Multi-projects and programmes
+32|Activity tracking
+33|Logframe monitoring
+34|Mobile data collection
+35|Analytics
+36|Get a quote
+37|CUSTOM
+38|Custom solution
+39|Built around your information needs.
+40|Information needs analysis
+41|Configuration and custom solution development
+42|Deployment on the client’s server
+43|Get a quote
+44|Hosting
+45|Cloud or
+46|on-premise
+47|Deployment takes between 1 and 5 weeks, depending on your choice.
+48|CLOUD SOLUTION
+49|Shared server, by subscription
+50|Hosted on highly secure servers with fault tolerance (99.97% availability), automatic upgrades and online support under a service level agreement.
+51|ON-PREMISE SOLUTION
+52|Hosted by the client
+53|Deployed on your own servers (private mode) and configured to take your specific needs into account.
+54|The platform provides
+55|What comes
+56|with DELTA
+57|Number of users, hosting and options vary by solution. Ask for a quote for the detail of your plan.
+58|Security certificate
+59|Fault tolerance 99.97%
+60|Audit trail
+61|System alerts
+62|Online support
+63|Service level agreement
+64|Automatic upgrades
+65|English, French, Arabic, Spanish, Portuguese
+66|Data reversibility
+67|Mobile application
+68|Online and offline data collection
+69|ODK and Kobo data import
+70|Getting started
+71|From first call to
+72|go-live
+73|Information needs analysis
+74|We listen to your programme and your M&amp;E method.
+75|Quote
+76|You choose the solution, hosting mode and options.
+77|Configuration
+78|DELTA is configured to your framework and users.
+79|Deployment &amp; training
+80|Live in 1 to 5 weeks, with webinars and local support.
+81|Which solution fits
+82|your organisation?
+83|Tell us about your programme and receive a tailored quote.
+84|Get a quote
+85|See customer stories

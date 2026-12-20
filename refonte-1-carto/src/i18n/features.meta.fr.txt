@@ -1,0 +1,2 @@
+0|Plateforme et fonctionnalités — DELTA Monitoring
+1|Portefeuille, gestion, indicateurs, collecte de données, tableaux de bord, SIG, partage des connaissances et administration : tous les modules de la plateforme DELTA Monitoring.

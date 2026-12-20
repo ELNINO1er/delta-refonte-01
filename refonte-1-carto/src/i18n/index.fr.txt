@@ -1,0 +1,241 @@
+0|S&amp;E
+1|Utilisé dans plus de 50 pays
+2|Le logiciel idéal pour le
+3|suivi
+4|&amp;
+5|l’évaluation
+6|Planifiez, suivez et rendez compte sur une seule plateforme, qui fonctionne sur
+7|le cloud|vos propres serveurs|tout appareil Android|les sites hors ligne
+8|Demander une démo
+9|Découvrir la plateforme
+10|English · Français · العربية · Español · Português &nbsp;·&nbsp; En service en 1 à 5 semaines
+11|Hors ligne
+12|collecte de données mobile
+13|de disponibilité, SLA cloud
+14|SIG
+15|résultats sur la carte
+16|DELTA Monitoring · Portefeuille de projets
+17|Écran du portefeuille DELTA Monitoring avec fiches projet, filtres de statut et recherche
+18|Financé et approuvé par les organisations qui font le développement
+19|Banque mondiale
+20|Banque africaine de développement
+21|Union européenne
+22|FIDA
+23|Banque asiatique de développement
+24|Banque islamique de développement
+25|FICR
+26|CORAF
+27|UNFPA · SWEDD
+28|Planning Institute of Jamaica
+29|SOS Sahel
+30|Observatoire du Sahara et du Sahel
+31|ADERIZ
+32|Footsteps Africa
+33|NSW Aboriginal Land Council
+34|Pourquoi DELTA
+35|Tableurs, dossiers dispersés et rapports tardifs masquent ce que vos projets accomplissent. DELTA vous offre
+36|une seule plateforme
+37|pour planifier, collecter, analyser et rendre compte, du cadre logique au terrain, et du terrain au bailleur.
+38|pays où DELTA est utilisé
+39|semaines pour être en service, cloud ou sur site
+40|de disponibilité de la solution cloud
+41|langues : EN, FR, AR, ES, PT
+42|Écosystème
+43|Intégrez le suivi-évaluation aux outils
+44|que vous utilisez déjà
+45|DELTA se place au centre de vos données : couches SIG, formulaires collectés sur le terrain, documents partagés et comptabilité alimentent un seul cadre de résultats, sans donnée laissée de côté.
+46|Importez les données ODK et Kobo
+47|Utilisez ArcGIS et GeoServer pour les couches spatiales
+48|Connectez vos documents SharePoint
+49|Abonnement cloud ou vos propres serveurs
+50|Découvrir la plateforme
+51|DELTA
+52|ArcGIS
+53|Couches SIG
+54|GeoServer
+55|Services cartographiques
+56|SharePoint
+57|Documents
+58|ODK
+59|Formulaires terrain
+60|Kobo
+61|Formulaires terrain
+62|Comptabilité
+63|Finance
+64|Une plateforme pour tous les utilisateurs
+65|Du portefeuille à la preuve,
+66|dans un seul flux connecté
+67|Chaque module est connecté : un chiffre saisi sur le terrain remonte jusqu’à votre cadre de résultats. Les animations ci-dessous sont illustratives ; les vrais écrans sont sur la page Plateforme.
+68|Portefeuille
+69|Tous vos projets
+70|Planification
+71|Activités et budgets
+72|Indicateurs
+73|De la base à la cible
+74|Tableaux de bord
+75|Générés automatiquement
+76|SIG
+77|Résultats sur une carte
+78|Voyez tous vos projets au même endroit
+79|Vues liste, carte et tableau de bord
+80|Filtrez par statut : non démarré, actif, suspendu, terminé
+81|Indicateurs transversaux pour des initiatives similaires
+82|En savoir plus
+83|Flux animé
+84|Planifiez activités et budgets
+85|Planification globale ou pluriannuelle
+86|Plan de travail et budget annuel (PTBA)
+87|Plans à court terme par semestre, trimestre ou mois
+88|En savoir plus
+89|Flux animé
+90|Suivez les indicateurs de la base à la cible
+91|Une hiérarchie logique d’objectifs, d’effets et de produits
+92|Calculateur intégré pour vos formules d’indicateurs
+93|Rapports prêts à l’emploi et vue du cadre de résultats
+94|En savoir plus
+95|Flux animé
+96|Des tableaux de bord qui se construisent seuls
+97|Analyse des activités, du budget et des indicateurs
+98|Jauges de % du budget, % de la cible et achèvement
+99|Exportez les graphiques ou partagez-les avec votre équipe
+100|En savoir plus
+101|Flux animé
+102|Mettez vos résultats sur la carte
+103|Superposez des couches de données avec filtres et légendes
+104|Repérez les tendances que tableaux et graphiques cachent
+105|Compatible avec ArcGIS et GeoServer
+106|En savoir plus
+107|Flux animé
+108|Cadre de résultats
+109|Votre cadre logique,
+110|construit étape par étape
+111|Faites défiler pour voir un cadre de résultats se construire. Dans DELTA, chaque niveau reste relié : un chiffre saisi sur le terrain remonte jusqu’à l’objectif. Les valeurs affichées sont illustratives.
+112|Objectif
+113|Le changement à long terme auquel vous contribuez.
+114|Effets
+115|Les changements que votre intervention produit.
+116|Produits
+117|Les biens et services réalisés.
+118|Indicateurs
+119|Valeurs de base, cibles et réalisations qui prouvent les progrès.
+120|Objectif · Meilleurs résultats de santé
+121|Effet 1 · Accès aux soins
+122|Effet 2 · Qualité des soins
+123|Produit 1.1
+124|Produit 1.2
+125|Produit 2.1
+126|Produit 2.2
+127|Indicateur
+128|Indicateur
+129|Indicateur
+130|Indicateur
+131|Présence mondiale
+132|Une confiance dans
+133|plus de 50 pays
+134|De la reconstruction du système de santé en Afrique centrale à la gestion des terres autochtones en Australie. Survolez un point pour lire l’histoire.
+135|Solutions
+136|Une solution de suivi-évaluation pour
+137|chaque organisation
+138|Abonnement cloud partagé ou déploiement sur vos propres serveurs. Les devis sont adaptés à votre programme.
+139|PMU
+140|Unités de gestion de projet
+141|Plan de travail et budget annuels, indicateurs, collecte mobile et tableaux de bord pour les unités de coordination.
+142|Voir PMU
+143|OSAPP
+144|Administration publique
+145|Planifiez, hiérarchisez et suivez les investissements publics par secteur, lieu et source de financement.
+146|Voir OSAPP
+147|ONG
+148|ONG
+149|Partagez l’information en temps réel avec partenaires, bailleurs et agences.
+150|Voir ONG
+151|SUR MESURE
+152|Solution sur mesure
+153|Conçue autour de vos besoins d’information et déployée sur votre serveur si vous le souhaitez.
+154|Voir Sur mesure
+155|Inspirez-vous de nos clients
+156|Plébiscité par les
+157|professionnels du suivi-évaluation
+158|Leila Nadjeb
+159|Professionnelle du suivi-évaluation, Algérie
+160|Abdoulaye Diop
+161|Professionnel du suivi-évaluation, Sénégal
+162|Francisco Pereira
+163|Coordinateur de projet, Brésil
+164|L
+165|« Je travaille avec une équipe répartie dans tout le pays, et grâce à DELTA nous collaborons sur notre base de données de façon fluide. »
+166|Leila Nadjeb
+167|Professionnelle du suivi-évaluation, Algérie
+168|A
+169|« DELTA est le meilleur investissement pour une gestion axée sur les résultats précise et efficace. J’aborde plus que les activités et les produits : je me concentre sur les effets et l’impact. »
+170|Abdoulaye Diop
+171|Professionnel du suivi-évaluation, Sénégal
+172|F
+173|« En tant que responsable de terrain, mes données doivent me suivre et rester accessibles. DELTA me permet de saisir l’information en déplacement. »
+174|Francisco Pereira
+175|Coordinateur de projet, Brésil
+176|Témoignages clients
+177|Une solution éprouvée,
+178|sur le terrain
+179|Précédent
+180|Suivant
+181|FICR · République centrafricaine
+182|Reconstruire le système de santé sur une seule plateforme
+183|DELTA gère la planification, le développement et le suivi d’un projet de reconstruction soutenu par la KfW, avec documents et données centralisés.
+184|Lire le témoignage →
+185|Planning Institute of Jamaica
+186|Des rapports en temps réel entre communautés
+187|Un portail web où les utilisateurs planifient, suivent et rendent compte des projets, tandis que le Secrétariat surveille les indicateurs clés du programme.
+188|Lire le témoignage →
+189|Observatoire du Sahara et du Sahel · Tunisie
+190|Une seule vue sur 12 pays et un fonds de 1,1 Md US$
+191|Un suivi en temps réel et des visualisations accessibles pour suivre l’initiative BRICKS et répartir les ressources.
+192|Lire le témoignage →
+193|ADERIZ · Côte d’Ivoire
+194|De la collecte manuelle aux indicateurs en temps réel
+195|Moins d’erreurs, du temps gagné et une vue en direct pour repérer les zones en retard et corriger vite.
+196|Lire le témoignage →
+197|SWEDD · UNFPA, Sénégal
+198|Autonomiser les femmes du Sahel, grâce aux données
+199|Un traitement simplifié des données d’interventions dans plusieurs régions et une gestion financière facilitée entre les pays.
+200|Lire le témoignage →
+201|Tous les témoignages
+202|Dix organisations, une seule plateforme
+203|FICR, PIOJ, SOS Sahel, NSWALC, CORAF, OSS, ADERIZ, Footsteps, SWEDD et PDAC.
+204|Voir tous les témoignages clients →
+205|Ressources
+206|Des idées pour mener un
+207|meilleur suivi-évaluation
+208|Des réflexions neuves issues du blog DELTA, et un centre d’apprentissage complet.
+209|Blog
+210|Le vrai coût du suivi-évaluation sur Excel
+211|Sur la ligne budgétaire, le tableur ne coûte rien. Le coût apparaît ailleurs.
+212|Lire l’article →
+213|Blog
+214|Théorie du changement : à quoi elle sert vraiment, au-delà du schéma
+215|Réduite à un schéma produit pour un bailleur, elle perd l’essentiel de sa valeur.
+216|Lire l’article →
+217|Blog
+218|Plus de données, moins de décisions : pourquoi le suivi-évaluation pilote rarement les projets
+219|Les projets produisent plus de données que jamais, mais elles ne pilotent presque rien.
+220|Lire l’article →
+221|Parcourir toutes les ressources
+222|FAQ
+223|Des questions,
+224|des réponses
+225|Combien de temps faut-il pour être en service ?
+226|Le déploiement prend de 1 à 5 semaines selon le mode d’hébergement choisi et l’ampleur de la configuration de votre cadre, suivi de webinaires et d’un support local.
+227|Cloud ou sur site ?
+228|Sur le cloud, DELTA tourne sur un serveur partagé, très sécurisé et tolérant aux pannes, avec mises à niveau automatiques et support en ligne dans le cadre d’un accord de niveau de service. Sur site, il est déployé sur vos propres serveurs, configuré selon vos besoins.
+229|Les équipes peuvent-elles collecter des données hors ligne ?
+230|Oui. L’application mobile DELTA pour Android permet de charger vos formulaires, de travailler sans connexion, puis de glisser un formulaire pour envoyer ses enregistrements vers la base de données de votre organisation. Les données ODK et Kobo peuvent aussi être importées.
+231|Quelles langues sont prises en charge ?
+232|Anglais, français, arabe, espagnol et portugais.
+233|À qui DELTA s’adresse-t-il ?
+234|Aux unités de gestion de projet, administrations publiques, ONG et agences internationales, avec des solutions nommées PMU, OSAPP, ONG et Sur mesure.
+235|Commencer
+236|Prêt à rendre vos résultats
+237|visibles ?
+238|Parlez-nous de votre programme. Vous recevrez une démo adaptée et un devis pour le déploiement cloud ou sur site qui vous convient.
+239|Demander une démo
+240|Télécharger la brochure

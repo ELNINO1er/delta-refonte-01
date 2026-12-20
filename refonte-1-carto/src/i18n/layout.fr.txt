@@ -1,0 +1,127 @@
+0|Nouveau
+1|Pourquoi le suivi-évaluation pilote rarement les projets, et comment y remédier.
+2|Lire l’article →
+3|Fermer l’annonce
+4|×
+5|DELTA Monitoring
+6|DELTA Monitoring
+7|Navigation principale
+8|Plateforme
+9|Modules clés
+10|Vue d’ensemble
+11|Toute la plateforme en un coup d’œil
+12|Portefeuille
+13|Tous vos projets au même endroit
+14|Gestion
+15|Plans de travail, budgets et fonds
+16|Indicateurs
+17|Valeurs de base, cibles et réalisations
+18|Analyse &amp; contrôle
+19|Collecte de données
+20|En ligne et hors ligne, application mobile
+21|Tableaux de bord
+22|Des rapports qui se rédigent seuls
+23|Cartographie SIG
+24|Les résultats là où ils se produisent
+25|Apprentissage
+26|Connaissances et communautés
+27|Administration
+28|Utilisateurs, circuits de validation, piste d’audit
+29|Déployez à votre façon
+30|Abonnement cloud partagé ou vos propres serveurs. En service en 1 à 5 semaines.
+31|Cloud
+32|Sur site
+33|ArcGIS
+34|GeoServer
+35|ODK
+36|Kobo
+37|Voir une démo en direct
+38|Solutions
+39|Par organisation
+40|PMU
+41|Unités de gestion de projet
+42|OSAPP
+43|Administration publique
+44|ONG
+45|Partagez avec bailleurs et partenaires
+46|Sur mesure
+47|Conçue autour de vos besoins
+48|Par besoin
+49|Cadre de résultats
+50|Cadre logique et indicateurs
+51|Plan de travail &amp; budget
+52|Suivi du PTBA
+53|Données terrain
+54|Mobile et hors ligne
+55|Géospatial
+56|Cartographiez vos résultats
+57|Hébergement &amp; offres
+58|Cloud
+59|Partagé, disponibilité de 99,97 %
+60|Sur site
+61|Sur vos propres serveurs
+62|Demander un devis
+63|Adapté à votre programme
+64|Clients
+65|Témoignages clients
+66|FICR
+67|Reconstruire la santé en République centrafricaine
+68|Observatoire du Sahara et du Sahel
+69|12 pays, une seule vue
+70|Planning Institute of Jamaica
+71|Rapports communautaires en temps réel
+72|ADERIZ
+73|Du manuel au temps réel
+74|Tous les témoignages clients
+75|« DELTA est le meilleur investissement pour une gestion axée sur les résultats précise et efficace. »
+76|Abdoulaye Diop, professionnel du suivi-évaluation, Sénégal
+77|Lire les témoignages →
+78|Ressources
+79|Apprendre
+80|Blog &amp; guides
+81|Articles sur le suivi-évaluation
+82|Centre d’apprentissage
+83|Documentation par module
+84|Webinaires
+85|Vidéos et formations
+86|Échanger
+87|Contact
+88|Parler à l’équipe
+89|DeltaGIS
+90|L’éditeur
+91|Brochure
+92|PDF, modules et solutions
+93|Dernier article
+94|Le vrai coût du suivi-évaluation sur Excel.
+95|Lire maintenant
+96|Demander une démo
+97|Demander un devis
+98|Demander une démo
+99|Demander un devis
+100|Menu
+101|DELTA Monitoring
+102|Logiciel de suivi, d’évaluation, de redevabilité et d’apprentissage pour les projets et les programmes. Conçu par DeltaGIS.
+103|Demander une démo
+104|Plateforme
+105|Fonctionnalités
+106|Portefeuille
+107|Indicateurs
+108|Cartographie SIG
+109|Solutions
+110|PMU
+111|OSAPP
+112|ONG
+113|Sur mesure
+114|Ressources
+115|Blog &amp; guides
+116|Témoignages clients
+117|Centre d’apprentissage
+118|Brochure (PDF)
+119|Entreprise
+120|DeltaGIS
+121|Contact
+122|Politique de confidentialité
+123|Conditions
+124|Accord de niveau de service
+125|contact@delta-monitoring.com
+126|© 2026 DELTA · DeltaGIS. Tous droits réservés.

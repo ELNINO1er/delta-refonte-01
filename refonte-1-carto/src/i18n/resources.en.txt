@@ -1,0 +1,99 @@
+0|Resources
+1|Learn, share and
+2|get the most
+3|from M&amp;E
+4|Articles on monitoring and evaluation practice, plus the learning centre for DELTA users.
+5|Blog
+6|Monitoring &amp;
+7|evaluation
+8|articles
+9|Practice
+10|The true cost of running M&amp;E on Excel
+11|On the budget line, the spreadsheet costs nothing. The cost appears elsewhere.
+12|Read article →
+13|Method
+14|Theory of change: what it is really for, beyond the diagram
+15|Reduced to a diagram produced for a donor, it loses most of its value.
+16|Read article →
+17|Evaluation
+18|Impact evaluation: a luxury reserved for large projects?
+19|The real question is not whether a project is big, but what you need to learn.
+20|Read article →
+21|Method
+22|Choosing an M&amp;E method: start from the evaluation question
+23|The first question is not “how will we collect the data?”.
+24|Read article →
+25|Method
+26|Logical framework and complex projects: outdated or ready to evolve?
+27|More than fifty years after its introduction, the logical framework is still debated.
+28|Read article →
+29|Indicators
+30|Achievement rates: what they don’t tell you about project performance
+31|A project can show 95% achievement rates and still deliver little.
+32|Read article →
+33|Evaluation
+34|Equity evaluation: measuring if a project truly leaves no one behind
+35|A project can perform well without being equitable.
+36|Read article →
+37|Learning
+38|The paradox of perfect M&amp;E: when rigor prevents learning
+39|How a technically flawless M&amp;E system can limit organisational learning.
+40|Read article →
+41|Practice
+42|More data, fewer decisions: why M&amp;E rarely steers projects
+43|Projects produce more data than ever, yet it steers almost nothing.
+44|Read article →
+45|Accountability
+46|Accountability to beneficiaries: a paradigm shift
+47|Do beneficiaries have a right to the results of the project?
+48|Read article →
+49|Indicators
+50|Capacity building indicators: how to truly measure training outcomes
+51|Training is not transforming. Measuring is not counting.
+52|Read article →
+53|Learning
+54|Data, information, knowledge: the confusion that costs projects dearly
+55|Three terms used interchangeably in logical frameworks.
+56|Read article →
+57|See all articles on the DELTA blog
+58|Learning centre
+59|Everything to
+60|master DELTA
+61|The knowledge base covers each module. Some categories need a DELTA login.
+62|Getting started
+63|Log in and discover the main toolbar.
+64|Portfolio
+65|List, map and dashboard views of your projects.
+66|Management
+67|Plan activities, budgets and funds.
+68|Indicators (KPIs)
+69|Baselines, targets, actuals and reports.
+70|Data collection
+71|Forms, mobile app and offline mode.
+72|Dashboards
+73|Charts, gauges and shareable reports.
+74|Learning
+75|Knowledge sharing and communities of practice.
+76|Administration
+77|Users, permissions and workflows.
+78|Webinars
+79|Working with reports.
+80|Trainings
+81|How to create a project.
+82|Product brochure (PDF)
+83|Modules and solutions in one document.
+84|FAQ
+85|Using the
+86|DELTA mobile app
+87|How do I install and log in?
+88|DELTA mobile is an Android application you can install on any tablet or smartphone. Open it, then enter your email address, your password and the name of your space.
+89|What is in the app menu?
+90|Home lists your projects. Activities collects data on project activities. Indicators lets you enter values for monitoring indicators. Forms shows the electronic data collection records.
+91|How do I add, edit or delete data?
+92|Choose the data type, then use the + button for a new record and Validate to finish. Tap an entry to modify it, or drag it to the left to display the delete button.
+93|How do I sync, and can I work offline?
+94|Swipe a form row from right to left and press Update Data to transfer it to your organisation’s database. Press Load to put the data on your device, then work without an internet connection.
+95|Questions we
+96|haven’t answered?
+97|Our team is happy to help.
+98|Contact us

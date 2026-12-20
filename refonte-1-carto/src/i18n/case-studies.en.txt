@@ -1,0 +1,125 @@
+0|Customer stories
+1|A field-proven M&amp;E solution,
+2|in the field
+3|Ten organisations tell how DELTA helps them plan, monitor and learn.
+4|All
+5|International agencies
+6|NGOs
+7|Projects
+8|IFRC · Central African Republic
+9|Rebuilding the health system on one platform
+10|A health system reconstruction project backed by the German bank KfW.
+11|Challenge, solution, outcome
+12|Challenge
+13|After years of political and civil turmoil, the healthcare system suffered major setbacks. Managing the reconstruction required a system able to unify documents, centralise data, run most analyses and ensure transparency for all stakeholders.
+14|Solution
+15|DELTA manages all aspects of the initiative: planning, development and monitoring, with documents integrated and data centralised.
+16|Outcome
+17|Greater efficiency and transparency, with activities, documents, data and stakeholder communication in one platform.
+18|Planning Institute of Jamaica
+19|Community Renewal Programme
+20|Real-time reporting across multiple projects in unstable communities.
+21|Challenge, solution, outcome
+22|Challenge
+23|The programme, launched in 2011, had to monitor multiple projects, collect data and report, while the lack of real-time reporting prevented stakeholders from tracking progress.
+24|Solution
+25|A user-friendly web portal: registered users plan, track and report on their projects, while the Secretariat monitors key indicators across projects. Data collection, aggregation, analysis and reporting are streamlined.
+26|Outcome
+27|The Secretariat oversees critical indicators across projects, with real-time reporting that fosters transparency and accountability.
+28|SOS Sahel · Sahel region
+29|One system for projects, indicators and documents
+30|An NGO working across several countries in the Sahel.
+31|Challenge, solution, outcome
+32|Challenge
+33|A widespread presence and diverse projects made data management and workflow optimisation difficult, with a need for reliable reporting.
+34|Solution
+35|DELTA, fully configured to their needs, integrates projects, indicators and documents with clearly defined workflows and access by authorisation level.
+36|Outcome
+37|Improved workflow efficiency, streamlined data management from form design to analytics, enhanced reporting and increased accountability and traceability.
+38|NSW Aboriginal Land Council · Australia
+39|Centralised monitoring for a leading indigenous organisation
+40|Real-time tracking of programmes and initiatives.
+41|Challenge, solution, outcome
+42|Challenge
+43|Without a centralised data management system, it was hard to monitor and evaluate programmes and initiatives effectively.
+44|Solution
+45|DELTA handles large datasets, offers real-time tracking and detailed analysis, and adapts easily to the organisation.
+46|Outcome
+47|Streamlined collection, processing and visualisation of data, with detailed and up-to-date reports for timely strategic decisions.
+48|CORAF · 23 countries
+49|National research systems report on one platform
+50|West and Central African Council for Agricultural Research and Development.
+51|Challenge, solution, outcome
+52|Challenge
+53|Despite strong M&amp;E capabilities, the council faced challenges in data management and learning.
+54|Solution
+55|An online MEAL and data management platform where staff and members of national agricultural research systems access and report indicators linked to the operational plan.
+56|Outcome
+57|Better data management and learning, more transparency and collaboration, and more data-driven decisions for the 2018–2022 operational plan.
+58|Sahara and Sahel Observatory · Tunisia
+59|One view over 12 countries and a US$1.1 billion fund
+60|The BRICKS initiative, a vast multi-country programme.
+61|Challenge, solution, outcome
+62|Challenge
+63|The scale, geographic diversity and complexity of the programme made traditional M&amp;E tools fall short.
+64|Solution
+65|Real-time monitoring, data analytics and accessible visualisations to track initiatives across 12 countries, manage resources and milestones, and generate reports.
+66|Outcome
+67|Faster identification of operational obstacles, quicker reporting, optimised resource distribution and precise assessment of interventions’ impact.
+68|ADERIZ · Côte d’Ivoire
+69|From manual collection to real-time indicators
+70|The agency in charge of the National Rice Development Strategy.
+71|Challenge, solution, outcome
+72|Challenge
+73|Manual data collection and storage caused errors, delayed decisions and hindered progress tracking.
+74|Solution
+75|An integrated platform from collection and storage to analysis and visualisation, with real-time tracking and reporting.
+76|Outcome
+77|Better data accuracy, fewer errors, time and resources saved, and real-time insight to spot underperforming areas and correct quickly.
+78|Footsteps Africa · Malawi
+79|Measuring impact on water, food and gender equality
+80|An NGO tracking the water value chain.
+81|Challenge, solution, outcome
+82|Challenge
+83|Manual systems made it hard to track the water value chain and to measure improvements in water access, food production, income and gender equality.
+84|Solution
+85|Real-time data collection and analysis, with accurate tracking of key performance indicators.
+86|Outcome
+87|Improved data accuracy and process efficiency, with geo-tagging, automated reporting and data sharing for transparency with stakeholders.
+88|SWEDD · UNFPA, Senegal
+89|Empowering women across the Sahel, with data
+90|Sahel Women’s Empowerment and Demographic Dividend project.
+91|Challenge, solution, outcome
+92|Challenge
+93|A vast amount of data from interventions in different regions, plus the financial data managed by the regional coordination for all countries.
+94|Solution
+95|The Regional Technical Secretariat used DELTA to monitor and evaluate the programme, share information and communicate between stakeholders.
+96|Outcome
+97|Streamlined processing and analysis of data, faster decisions and easier financial management across all countries.
+98|PDAC · Republic of Congo
+99|Commercial agriculture development, measured
+100|Raising productivity and market access for producer groups.
+101|Challenge, solution, outcome
+102|Challenge
+103|Low productivity, limited market access and weak support for agro-industrial enterprises, with difficulty in ensuring smooth implementation and impact evaluation.
+104|Solution
+105|DELTA to measure implementation progress, generate indicators for results and impact, and share the project’s achievements with stakeholders.
+106|Outcome
+107|Specialised data collection tools at each stage, so the team could quickly identify and address challenges and make informed decisions.
+108|Testimonials
+109|Trusted by
+110|MEL professionals
+111|“I work with a team across the country, and we are able to work collaboratively and seamlessly on our database through DELTA.”
+112|Leila Nadjeb
+113|MEL professional, Algeria
+114|“DELTA is the best investment for precise and effective Result Based Management. I go beyond activities and outputs to focus on outcomes and impact.”
+115|Abdoulaye Diop
+116|MEL professional, Senegal
+117|“As a field manager, I need my data to follow me and be readily accessible. DELTA lets me log information on the go.”
+118|Francisco Pereira
+119|Project Coordinator, Brazil
+120|Your programme could be
+121|next
+122|Tell us about your needs and we will prepare a tailored demo.
+123|Request a demo
+124|Explore features

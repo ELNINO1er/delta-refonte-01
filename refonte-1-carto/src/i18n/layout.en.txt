@@ -1,0 +1,127 @@
+0|New
+1|Why M&amp;E rarely steers projects, and what to do about it.
+2|Read the article →
+3|Close announcement
+4|×
+5|DELTA Monitoring
+6|DELTA Monitoring
+7|Main
+8|Platform
+9|Core modules
+10|Overview
+11|The whole platform at a glance
+12|Portfolio
+13|Every project in one place
+14|Management
+15|Work plans, budgets and funds
+16|Indicators
+17|Baselines, targets and actuals
+18|Insight &amp; control
+19|Data collection
+20|Online and offline, mobile app
+21|Dashboards
+22|Reports that write themselves
+23|GIS mapping
+24|Results where they happen
+25|Learning
+26|Knowledge and communities
+27|Administration
+28|Users, workflows, audit trail
+29|Deploy your way
+30|Shared cloud subscription or your own servers. Live in 1 to 5 weeks.
+31|Cloud
+32|On-premise
+33|ArcGIS
+34|GeoServer
+35|ODK
+36|Kobo
+37|See a live demo
+38|Solutions
+39|By organisation
+40|PMU
+41|Project management units
+42|OSAPP
+43|Public administration
+44|NGO
+45|Share with donors and partners
+46|Custom
+47|Built around your needs
+48|By need
+49|Results framework
+50|Logframe and indicators
+51|Work plan &amp; budget
+52|AWPB tracking
+53|Field data
+54|Mobile and offline
+55|Geospatial
+56|Map your results
+57|Hosting &amp; plans
+58|Cloud
+59|Shared, 99.97% availability
+60|On-premise
+61|On your own servers
+62|Get a quote
+63|Tailored to your programme
+64|Customers
+65|Customer stories
+66|IFRC
+67|Rebuilding health in Central African Republic
+68|Sahara and Sahel Observatory
+69|12 countries, one view
+70|Planning Institute of Jamaica
+71|Real-time community reporting
+72|ADERIZ
+73|From manual to real-time
+74|All customer stories
+75|“DELTA is the best investment for precise and effective Result Based Management.”
+76|Abdoulaye Diop, MEL professional, Senegal
+77|Read the stories →
+78|Resources
+79|Learn
+80|Blog &amp; guides
+81|M&amp;E articles
+82|Learning centre
+83|Documentation by module
+84|Webinars
+85|Videos and trainings
+86|Connect
+87|Contact
+88|Talk to the team
+89|DeltaGIS
+90|The publisher
+91|Brochure
+92|PDF, modules and solutions
+93|Latest article
+94|The true cost of running M&amp;E on Excel.
+95|Read now
+96|Request a demo
+97|Get a quote
+98|Request a demo
+99|Get a quote
+100|Menu
+101|DELTA Monitoring
+102|Monitoring, evaluation, accountability and learning software for projects and programmes. Built by DeltaGIS.
+103|Request a demo
+104|Platform
+105|Features
+106|Portfolio
+107|Indicators
+108|GIS mapping
+109|Solutions
+110|PMU
+111|OSAPP
+112|NGO
+113|Custom
+114|Resources
+115|Blog &amp; guides
+116|Customer stories
+117|Learning centre
+118|Brochure (PDF)
+119|Company
+120|DeltaGIS
+121|Contact
+122|Privacy policy
+123|Terms
+124|Service level agreement
+125|contact@delta-monitoring.com
+126|© 2026 DELTA · DeltaGIS. All rights reserved.
